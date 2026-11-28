@@ -5914,7 +5914,44 @@ https://trello.com/invite/b/6af4000b58f4ebe6ea0a7dec/ATTIdc2403d2f47ede80c8541a0
 #### 5.2.4.5. Execution Evidence for Sprint Review
 
 #### 5.2.4.6. Services Documentation Evidence for Sprint Review
+
+
 #### 5.2.4.7. Software Deployment Evidence for Sprint Review
+
+Durante el Sprint 4, las actividades de despliegue se enfocaron en consolidar la versión final en producción de **NextPath**, asegurando que los **RESTful Web Services** en Azure cuenten con la documentación interactiva de **Scalar UI** habilitada y que la **Frontend Web Application** esté publicada apuntando de forma estable a la API REST real (reemplazando por completo la API simulada del Sprint 2).
+
+Las principales acciones de despliegue realizadas en este sprint comprenden:
+
+* **Actualización y Verificación del Backend en Azure App Service:** Se desplegaron los ajustes finales del servicio .NET Core en Azure, verificando variables de entorno, CORS, autenticación JWT y disponibilidad de todos los endpoints RESTful.
+* **Publicación y Validación de Scalar UI:** Se habilitó y comprobó el acceso público a la interfaz interactiva de **Scalar UI** sobre el servicio desplegado para consultar y probar los contratos de la API.
+* **Despliegue de la Web Application Integrada:** Se actualizó la configuración de entorno de producción de la aplicación web para consumir la URL base de la API real en Azure y se publicó la nueva versión en su hosting correspondiente .
+* **Pruebas de Humo y Conexión en Producción:** Se validaron los flujos clave de autenticación, navegación por rol (`Student` y `Psychologist`) y consumo de datos reales tras el despliegue final.
+
+##### Tabla de Evidencia de Despliegue — Sprint 4
+
+| Componente / Evidencia | Dato real / Configuración |
+| :--- | :--- |
+| **Backend Repository** | https://github.com/VocaFyTeam/NextPath-Platfomr-Api.git |
+| **Backend Cloud & Service** | Microsoft Azure — Azure App Service (.NET Core) |
+| **Scalar UI Documentation URL** | https://vocafy-nextpath-api-b6c8drehfra7apgk.brazilsouth-01.azurewebsites.net/scalar/v1 |
+| **Frontend Repository** | https://github.com/VocaFyTeam/NextPath-WebPage.git |
+| **Frontend Hosting & URL** | https://vocafyteam.github.io/NextPath-WebPage/ |
+| **Landing Page URL** | https://vocafyteam.github.io/NextPath-LandingPage/ |
+| **Deployment Branch** | `main` |
+| **Deployment Date** | `2026-11-27`  |
+
+##### Evidencias Visuales de Despliegue
+
+
+*  Estado *Running* y configuración actualizada en **Azure App Service** para la versión final del backend.
+ ![Azure App Service Dashboard](images/azure_3.png)
+
+*  Interfaz de **Scalar UI** cargada desde el dominio público de producción mostrando los controladores y esquemas documentados.
+   ![Azure App Service Dashboard](images/scalar.png)
+
+*  Configuración de entorno de producción de la **Web Application** apuntando a la API REST real y vista de la aplicación desplegada operando con datos reales.
+ 
+
 #### 5.2.4.8. Team Collaboration Insights during Sprint
 ## 5.3. Validation Interviews
 
