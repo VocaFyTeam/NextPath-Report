@@ -5877,7 +5877,45 @@ Las principales actividades de despliegue realizadas durante este Sprint incluye
 
 *  Interfaz de **Scalar UI** desplegada en producción sobre el dominio de Azure, evidenciando la disponibilidad de los endpoints de IAM, Assessments, Career Exploration, Counseling, Monitoring, Community y Resources.
   ![Swagger UI en Azure](images/api-evidencia.png)
+### 5.2.4. Sprint 2
 
+### 5.2.4.1. Sprint Planning 4
+#### 5.2.4.2. Sprint Backlog 4
+**Objetivo del Sprint:** Conectar la aplicación web de NextPath al API REST real, documentar los servicios RESTful mediante Scalar UI, realizar la evaluación heurística aplicando mejoras de usabilidad y ejecutar pruebas integrales y despliegue final de cierre.
+
+**Sprint Goal:** *"La aplicación web de NextPath opera de forma integral contra la API REST real con autenticación y manejo de errores consistentes, cuenta con documentación interactiva actualizada en Scalar UI, ha sido evaluada y refinada bajo criterios heurísticos de usabilidad y supera las pruebas de extremo a extremo para el cierre del proyecto."*
+
+**Métricas y Configuración del Sprint 4:**
+* **Story Points comprometidos:** 22 SP
+* **Duración:** 2 semanas
+* **Stack Tecnológico:** Vue.js, C# / .NET Core, Entity Framework Core, Scalar UI, Azure App Service
+
+>Evidencia del Board:
+<div align="center">
+  <img src="images/sprintbacklog4.png" alt="sprint"><br><br>
+</div>
+**Evidencia del Board:**
+URL público del Board de Trello:
+https://trello.com/invite/b/6af4000b58f4ebe6ea0a7dec/ATTIdc2403d2f47ede80c8541a0c67dcaa489119E05A/nextpath
+
+
+| Sprint # | User Story ID | User Story Título | SP | Task ID | Task Título | Descripción | Estimación | Asignado a | Status |
+| :---: | :---: | :--- | :---: | :---: | :--- | :--- | :---: | :--- | :---: |
+| **Sprint 4** | TS 01, TS 07 | Conectar autenticación y recursos a la API real | 3 | **T4.1** | Integración Web App con IAM y Resources REST API | Reemplazar servicios mock en el frontend para autenticación, gestión de sesión JWT y biblioteca de recursos conectándolos a los endpoints reales del backend y manejando estados de carga y error. | 6h | Pérez, Sebastián (`FernBellido22`) | Done |
+| **Sprint 4** | TS 02, TS 03, TS 04, TS 13 | Conectar evaluaciones vocacionales y comunidad a la API real | 5 | **T4.2** | Integración Web App con Assessments y Community REST API | Conectar los flujos de tests vocacionales, resultados y foros/hilos de comunidad del frontend a los controladores REST reales, validando persistencia y respuestas HTTP. | 7h | Cruzalegui, Joaquin (`JoaquinCruzalegui`) | Done |
+| **Sprint 4** | TS 09, TS 10, TS 11, TS 12 | Conectar exploración de carreras, favoritos y tareas a la API real | 5 | **T4.3** | Integración Web App con CareerExploration y Tasks REST API | Integrar vistas de búsqueda, compatibilidad, simulación, favoritos y plan vocacional/tareas con los endpoints reales del backend, verificando filtros, estados y sincronización de datos. | 7h | Miranda, Jesús (`Jesus-Miranda-678`) | Done |
+| **Sprint 4** | TS 05, TS 06, TS 08 | Conectar sesiones de orientación y monitoreo a la API real | 4 | **T4.4** | Integración Web App con Counseling y Monitoring REST API | Conectar el agendamiento de sesiones de orientación, expedientes de estudiantes y registros de seguimiento clínico con los endpoints reales del backend. | 6h | Torres, Alisee (`ILisee1`) | Done |
+| **Sprint 4** | — | Documentar RESTful API con Scalar UI | 2 | **T4.5** | Configuración y Documentación Interactiva con Scalar UI | Configurar e integrar **Scalar UI** en el proyecto .NET Core, documentando controladores, esquemas DTO, códigos de estado HTTP y autenticación Bearer JWT para todos los endpoints. | 5h | Pérez, Sebastián (`FernBellido22`) | Done |
+| **Sprint 4** | — | Evaluar la aplicación web según heurísticas de usabilidad | 3 | **T4.6** | Evaluación Heurística y Corrección de Hallazgos UX | Realizar la evaluación heurística (p. ej., heurísticas de Nielsen) sobre la aplicación web integrada, documentar hallazgos por severidad y aplicar mejoras en navegación, feedback visual y mensajes de error. | 6h | 	Miranda, Jesús (`Jesus-Miranda-678`) | Donew |
+| **Sprint 4** | — | Validar calidad integral y publicar versión final | 2 | **T4.7** | Pruebas End-to-End, Corrección de Bugs y Despliegue Final | Ejecutar pruebas integrales de extremo a extremo (estudiante y psicólogo) contra el entorno real, corregir defectos detectados y verificar el despliegue final de frontend y backend. | 5h | Ravello, Luciana (`Lucyrcar-ID`) | Done |
+#### 5.2.4.3. Aspect Leaders and Collaborators
+
+#### 5.2.4.4. Development Evidence for Sprint Review
+#### 5.2.4.5. Execution Evidence for Sprint Review
+
+#### 5.2.4.6. Services Documentation Evidence for Sprint Review
+#### 5.2.4.7. Software Deployment Evidence for Sprint Review
+#### 5.2.4.8. Team Collaboration Insights during Sprint
 ## 5.3. Validation Interviews
 
 ### 5.3.1. Diseño de Entrevistas
