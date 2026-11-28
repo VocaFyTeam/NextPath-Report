@@ -5950,7 +5950,7 @@ Las principales acciones de despliegue realizadas en este sprint comprenden:
    ![Azure App Service Dashboard](images/scalar.png)
 
 *  Configuración de entorno de producción de la **Web Application** apuntando a la API REST real y vista de la aplicación desplegada operando con datos reales.
-  `![Web Application Conectada a API Real](ruta/a/captura-webapp-produccion.png)`
+ 
 
 #### 5.2.4.8. Team Collaboration Insights during Sprint
 ## 5.3. Validation Interviews
