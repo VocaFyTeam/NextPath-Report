@@ -3641,7 +3641,7 @@ Esta sección incluye secciones internas donde se presenta y explica la propuest
  
 
 ## 4.5. Web Applications Prototyping
-Se realizo en figma el siguiente prototipo:[enlace a el prototipo](https://www.figma.com/proto/94GGZMAWgMbWul2n6ebtfV/aplicaciones-web?node-id=32-2585&t=3DqncPLoa0s4RjPg-1&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=32%3A2585)
+Se realizo en figma el siguiente prototipo:[enlace a el prototipo]()
 ## 4.6. Domain-Driven Software Architecture
 
 ### 4.6.1. Design-Level Event Storming
@@ -6139,6 +6139,22 @@ Los errores y hallazgos serán puntuados tomando en cuenta la siguiente escala d
 - **Ejecución de Pruebas Piloto y Medición de Métricas**: Una vez desplegado el MVP completo, se recomienda ejecutar el periodo piloto de 2 meses con psicólogos y las 8 semanas de prueba beta con estudiantes. Esto permitirá recolectar datos cuantitativos reales para iterar la plataforma según las verdaderas necesidades de los segmentos objetivo antes de un lanzamiento comercial.
 
 ## Video About-the-Team
+
+| Inicio | Contenido |
+|---|---|
+| 00:00:00 | Testimonio de Fernando Sebastian Pérez Bellido |
+| 00:01:11 | Testimonio de Joaquin Cruzalegui Herrera |
+| 00:02:27 | Testimonio de Luciana Angelina Ravello Cárdenas |
+| 00:03:26 | Testimonio de Jesus Angel Yvan Miranda Cordova |
+| 00:04:48 | Testimonio de Alisee Muriel Torres Juárez |
+
+#### Enlaces de publicación
+
+| Plataforma | Enlace |
+|---|---|
+| Microsoft Stream | [Ver en Microsoft Stream](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202411261_upc_edu_pe/IQDrDQR39IDDS5lBOvIpYbafAU7DXA1g3g3YV1dgHU7Jf7E?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=P7YuFY) |
+| YouTube | [Ver en YouTube](https://youtu.be/OH6Tt2z6bUg) |
+
 
 # Bibliografía
 
