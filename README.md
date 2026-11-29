@@ -5335,8 +5335,8 @@ Entre las principales actividades planificadas se incluyen:
 | **Sprint 2 Review Summary** | Durante el Sprint 2 se desarrolló la primera versión del frontend de NextPath, incorporando las interfaces de autenticación, evaluaciones vocacionales, exploración de carreras, seguimiento del estudiante y acompañamiento psicológico. También se utilizó una API REST simulada mediante json-server para representar las operaciones y los datos necesarios. Con estos avances, el equipo cuenta con una base sobre la cual continuar el desarrollo de los servicios reales del backend. |
 | **Sprint 2 Retrospective Summary** | El Sprint 2 permitió avanzar en la implementación de las interfaces de la plataforma y en la coordinación del trabajo mediante GitHub. Sin embargo, se identificaron oportunidades de mejora relacionadas con la revisión de Pull Requests, la organización de ramas y la integración de cambios. Para el Sprint 3, se priorizará una distribución clara de responsabilidades, el desarrollo independiente de los Bounded Contexts y la revisión de los componentes antes de integrarlos al proyecto principal. |
 | **Sprint 3 Goal** | Desarrollar una primera versión funcional del backend de NextPath mediante una API RESTful organizada con Domain-Driven Design (DDD). El objetivo será implementar los componentes de dominio, aplicación, infraestructura e interfaces correspondientes a los nueve Bounded Contexts definidos, permitiendo gestionar las operaciones principales del sistema y preparando su posterior integración con el frontend. |
-| **Sprint 3 Velocity** | Por definir según el Sprint Backlog 3. |
-| **Sum of Story Points** | Por definir según las historias técnicas seleccionadas. |
+| **Sprint 3 Velocity** | 33 |
+| **Sum of Story Points** | 33 |
 
 
 ### 5.2.3.2. Aspect Leaders and Collaborators
@@ -5905,8 +5905,8 @@ Entre las principales actividades planificadas se incluyen:
 | **Sprint 3 Review Summary** | Durante el Sprint 3 se desarrolló la primera versión del backend de NextPath mediante una API RESTful organizada en bounded contexts. Se implementaron servicios para autenticación, evaluaciones vocacionales, exploración de carreras, sesiones de orientación, comunidad y monitoreo. |
 | **Sprint 3 Retrospective Summary** | El Sprint 3 permitió establecer una base funcional para conectar el frontend con servicios reales. Para el Sprint 4, el equipo priorizará la integración entre los repositorios, la revisión de permisos y reglas de negocio, y la validación de los cambios mediante Pull Requests y pruebas integrales. |
 | **Sprint 4 Goal** | Conectar la aplicación web de NextPath con la API REST real, documentar los servicios mediante Scalar UI, realizar una evaluación heurística con mejoras de usabilidad y ejecutar pruebas integrales para el cierre del proyecto. |
-| **Sprint 4 Velocity** | 22 SP, considerando completadas las tareas del Sprint Backlog 4. |
-| **Sum of Story Points** | 22 SP. |
+| **Sprint 4 Velocity** | 22 |
+| **Sum of Story Points** | 22  |
 
 #### 5.2.4.2. Aspect Leaders and Collaborators
 A continuación, se presenta la matriz LACX (Leadership-and-Collaboration Matrix), utilizada para organizar las responsabilidades del equipo durante el Sprint 4. La matriz destaca el liderazgo de las funcionalidades de vinculación entre estudiantes y psicólogos, y de generación de borradores de pruebas vocacionales mediante Gemini.
