@@ -5877,7 +5877,13 @@ Las principales actividades de despliegue realizadas durante este Sprint incluye
 
 *  Interfaz de **Scalar UI** desplegada en producción sobre el dominio de Azure, evidenciando la disponibilidad de los endpoints de IAM, Assessments, Career Exploration, Counseling, Monitoring, Community y Resources.
   ![Swagger UI en Azure](images/api-evidencia.png)
-### 5.2.4. Sprint 2
+
+<br>
+
+<br>
+
+
+### 5.2.4. Sprint 4
 
 ### 5.2.4.1. Sprint Planning 4
 #### 5.2.4.2. Sprint Backlog 4
@@ -6061,9 +6067,95 @@ A continuación, se muestra en detalle los commits realizados por cada miembro d
   </tbody>
 </table>
 
+<br>
+
+<br>
 
 
 #### 5.2.4.5. Execution Evidence for Sprint Review
+
+En esta sección se explican y presentan los avances de implementación correspondientes al Sprint 4, cuyo alcance principal fue conectar la aplicación web de NextPath al API REST real, documentar los servicios RESTful mediante Scalar UI, realizar la evaluación heurística aplicando mejoras de usabilidad y ejecutar pruebas integrales y despliegue final de cierre.
+
+A continuación, se presentan las evidencias de ejecución de las acciones implementadas durante el Sprint 4.
+
+<br>
+
+
+**Conexión de la aplicación web de Next Path con la RESTful API:**
+
+**Sección: Alumnos**
+
+<p align="center"><img alt="Entrevista-Joaquin1.2" src="images/evidencia-iam.png" /></p>
+<p align="center"><i>Evidencia: IAM implementado y con su respectivo enlace de Frontend a Backend </i></p>
+
+Se evidencia una correcta conexión del Frontend al Backend para el bounded context de IAM, ya que permitió al usuario iniciar sesión con sus credenciales y se muestra el mensaje de red de "200 OK".
+
+<br>
+
+<p align="center"><img alt="Entrevista-Joaquin1.2" src="images/evidencia-get-vocational-tests.png" /></p>
+<p align="center"><i>Evidencia: Visualización de los tests vocacionales para el alumno </i></p>
+
+Se evidencia una correcta conexión del Frontend al Backend, ya que permitió al usuario estudiante visualizar los tests vocacionales disponibles y se muestra el mensaje de red de "200 OK".
+
+<br>
+
+<p align="center"><img alt="Entrevista-Joaquin1.2" src="images/evidencia-iniciar-test.png" /></p>
+<p align="center"><i>Evidencia: Capacidad de poder iniciar un test vocacional de parte del alumno </i></p>
+
+<br>
+
+<p align="center"><img alt="Entrevista-Joaquin1.2" src="images/evidencia-get-carreras.png" /></p>
+<p align="center"><i>Evidencia: Visualización de todas las carreras disponibles </i></p>
+
+<br>
+
+<p align="center"><img alt="Entrevista-Joaquin1.2" src="images/evidencia-get-psicologos.png" /></p>
+<p align="center"><i>Evidencia: Visualización de todos los psicólogos disponibles en la plataforma </i></p>
+
+<br>
+
+<p align="center"><img alt="Entrevista-Joaquin1.2" src="images/evidencia-get-mensajes.png" /></p>
+<p align="center"><i>Evidencia: Visualización de los mensajes existentes (de ser posible) </i></p>
+
+<br>
+
+<p align="center"><img alt="Entrevista-Joaquin1.2" src="images/evidencia-post-mensaje.png" /></p>
+<p align="center"><i>Evidencia: Capacidad de poder enviar un mensaje a un usuario psicólogo correctamente </i></p>
+
+<br>
+
+<br>
+
+
+**Sección: Psicólogos**
+<p align="center"><img alt="Entrevista-Joaquin1.2" src="images/evidencia-psicologo-solicitudes-recibidas.png" /></p>
+<p align="center"><i>Evidencia: Visualización de todas las solicitudes recibidas de parte de un usuario alumno hacia un usuario psicólogo </i></p>
+
+<br>
+
+<p align="center"><img alt="Entrevista-Joaquin1.2" src="images/evidencia-psicologo-get-recursosvocacionales.png" /></p>
+<p align="center"><i>Evidencia: Visualización de todos los recursos vocacionales (de existir estos mismos) del usuario psicológo </i></p>
+
+<br>
+
+
+<p align="center"><img alt="Entrevista-Joaquin1.2" src="images/evidencia-psicologo-generar-tests-con-ia.png" /></p>
+<p align="center"><i>Evidencia: Creación de un test vocacional con ayuda de la Inteligencia Artifical integrada en la aplicación </i></p>
+
+<br>
+
+
+<p align="center"><img alt="Entrevista-Joaquin1.2" src="images/evidencia-psicologo-publicar-test-hechoconia.png" /></p>
+<p align="center"><i>Evidencia: Correcta publicación de un test vocacional con ayuda de la Inteligencia Artifical integrada en la aplicación </i></p>
+
+<br>
+
+
+<br>
+
+
+
+
 
 #### 5.2.4.6. Services Documentation Evidence for Sprint Review
 
