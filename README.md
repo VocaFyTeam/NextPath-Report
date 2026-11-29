@@ -5353,7 +5353,7 @@ Esta distribución permitirá que los integrantes trabajen de manera independien
 | Cruzalegui, Joaquin | JoaquinCruzalegui | C | C | C | C | C | C | **L** | **L** | C |
 | Ravello, Luciana | Lucyrcar-ID | C | C | C | C | C | C | C | C | **L** |
 
-**L = Leader | C = Collaborator**
+> **L = Leader | C = Collaborator**
 
 #### 5.2.3.3. Sprint Backlog 3
 
@@ -5914,12 +5914,12 @@ A continuación, se presenta la matriz LACX (Leadership-and-Collaboration Matrix
 | Team Member | GitHub Username | IAM / Vinculación | Counseling | Assessments / Gemini AI | Frontend Linking |
 |---|---|:---:|:---:|:---:|:---:|
 | Cruzalegui, Joaquin | JoaquinCruzalegui | **L** | **L** | C | **L** |
-| Pérez, Sebastián | FernBellido22 | C | C | **L** | C |
+| Pérez, Sebastián | FernBellido22 | C | C | **L** | **L** |
 | Miranda, Jesús | Jesus-Miranda-678 | C | C | C | C |
 | Torres, Alisee | ILisee1 | C | C | C | C |
 | Ravello, Luciana | Lucyrcar-ID | C | C | C | C |
 
-L = Leader | C = Collaborator
+> **L = Leader | C = Collaborator**
 
 #### 5.2.4.3. Sprint Backlog 4
 **Objetivo del Sprint:** Conectar la aplicación web de NextPath al API REST real, documentar los servicios RESTful mediante Scalar UI, realizar la evaluación heurística aplicando mejoras de usabilidad y ejecutar pruebas integrales y despliegue final de cierre.
