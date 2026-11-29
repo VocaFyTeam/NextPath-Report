@@ -5877,10 +5877,51 @@ Las principales actividades de despliegue realizadas durante este Sprint incluye
 
 *  Interfaz de **Scalar UI** desplegada en producción sobre el dominio de Azure, evidenciando la disponibilidad de los endpoints de IAM, Assessments, Career Exploration, Counseling, Monitoring, Community y Resources.
   ![Swagger UI en Azure](images/api-evidencia.png)
-### 5.2.4. Sprint 2
+### 5.2.4. Sprint 4
 
 ### 5.2.4.1. Sprint Planning 4
-#### 5.2.4.2. Sprint Backlog 4
+El Sprint Planning 4 tiene como objetivo conectar la aplicación web de NextPath con la API REST real, documentar los servicios mediante Scalar UI, mejorar la usabilidad de la plataforma y validar su funcionamiento integral antes del despliegue final.
+
+Durante este sprint, el equipo trabajará en la integración de los bounded contexts del backend con las vistas correspondientes del frontend. También se revisarán la autenticación, la gestión de errores, la documentación de los endpoints y los flujos principales para estudiantes y psicólogos.
+
+Entre las principales actividades planificadas se incluyen:
+- Conectar la autenticación y la biblioteca de recursos del frontend con los endpoints reales de IAM y Resources.
+- Integrar los flujos de evaluaciones vocacionales, resultados y comunidad con la API REST.
+- Conectar la exploración de carreras, favoritos y tareas con los endpoints de Career Exploration y Tasks.
+- Integrar las sesiones de orientación y el monitoreo de estudiantes con la API.
+- Configurar Scalar UI para documentar los endpoints, DTO, códigos de estado y autenticación Bearer JWT.
+- Realizar una evaluación heurística de la aplicación y corregir los hallazgos de usabilidad.
+- Ejecutar pruebas integrales, corregir errores y verificar el despliegue final.
+
+| Campo | Detalle |
+|---|---|
+| **Sprint #** | Sprint 4 |
+| **Sprint Planning Background** | Después de implementar la primera versión del backend durante el Sprint 3, el equipo conectará la aplicación web con los servicios REST reales. El trabajo también incluirá la documentación interactiva de la API, la evaluación de usabilidad y la validación de los flujos principales antes del despliegue final. |
+| **Date** | November 22, 2026 |
+| **Time** | 6:00 PM |
+| **Location** | Virtual meeting via Google Meet. |
+| **Prepared By** | Equipo NextPath. |
+| **Attendees (to planning meeting)** | Cruzalegui, Joaquin; Ravello, Luciana; Miranda, Jesús; Torres, Alisee; Pérez, Sebastián. |
+| **Sprint 3 Review Summary** | Durante el Sprint 3 se desarrolló la primera versión del backend de NextPath mediante una API RESTful organizada en bounded contexts. Se implementaron servicios para autenticación, evaluaciones vocacionales, exploración de carreras, sesiones de orientación, comunidad y monitoreo. |
+| **Sprint 3 Retrospective Summary** | El Sprint 3 permitió establecer una base funcional para conectar el frontend con servicios reales. Para el Sprint 4, el equipo priorizará la integración entre los repositorios, la revisión de permisos y reglas de negocio, y la validación de los cambios mediante Pull Requests y pruebas integrales. |
+| **Sprint 4 Goal** | Conectar la aplicación web de NextPath con la API REST real, documentar los servicios mediante Scalar UI, realizar una evaluación heurística con mejoras de usabilidad y ejecutar pruebas integrales para el cierre del proyecto. |
+| **Sprint 4 Velocity** | 22 SP, considerando completadas las tareas del Sprint Backlog 4. |
+| **Sum of Story Points** | 22 SP. |
+
+#### 5.2.4.2. Aspect Leaders and Collaborators
+A continuación, se presenta la matriz LACX (Leadership-and-Collaboration Matrix), utilizada para organizar las responsabilidades del equipo durante el Sprint 4. La matriz destaca el liderazgo de las funcionalidades de vinculación entre estudiantes y psicólogos, y de generación de borradores de pruebas vocacionales mediante Gemini.
+
+| Team Member | GitHub Username | IAM / Vinculación | Counseling | Assessments / Gemini AI | Frontend Linking |
+|---|---|:---:|:---:|:---:|:---:|
+| Cruzalegui, Joaquin | JoaquinCruzalegui | **L** | **L** | C | **L** |
+| Pérez, Sebastián | FernBellido22 | C | C | **L** | C |
+| Miranda, Jesús | Jesus-Miranda-678 | C | C | C | C |
+| Torres, Alisee | ILisee1 | C | C | C | C |
+| Ravello, Luciana | Lucyrcar-ID | C | C | C | C |
+
+L = Leader | C = Collaborator
+
+#### 5.2.4.3. Sprint Backlog 4
 **Objetivo del Sprint:** Conectar la aplicación web de NextPath al API REST real, documentar los servicios RESTful mediante Scalar UI, realizar la evaluación heurística aplicando mejoras de usabilidad y ejecutar pruebas integrales y despliegue final de cierre.
 
 **Sprint Goal:** *"La aplicación web de NextPath opera de forma integral contra la API REST real con autenticación y manejo de errores consistentes, cuenta con documentación interactiva actualizada en Scalar UI, ha sido evaluada y refinada bajo criterios heurísticos de usabilidad y supera las pruebas de extremo a extremo para el cierre del proyecto."*
@@ -5908,7 +5949,6 @@ https://trello.com/invite/b/6af4000b58f4ebe6ea0a7dec/ATTIdc2403d2f47ede80c8541a0
 | **Sprint 4** | — | Documentar RESTful API con Scalar UI | 2 | **T4.5** | Configuración y Documentación Interactiva con Scalar UI | Configurar e integrar **Scalar UI** en el proyecto .NET Core, documentando controladores, esquemas DTO, códigos de estado HTTP y autenticación Bearer JWT para todos los endpoints. | 5h | Pérez, Sebastián (`FernBellido22`) | Done |
 | **Sprint 4** | — | Evaluar la aplicación web según heurísticas de usabilidad | 3 | **T4.6** | Evaluación Heurística y Corrección de Hallazgos UX | Realizar la evaluación heurística (p. ej., heurísticas de Nielsen) sobre la aplicación web integrada, documentar hallazgos por severidad y aplicar mejoras en navegación, feedback visual y mensajes de error. | 6h | 	Miranda, Jesús (`Jesus-Miranda-678`) | Donew |
 | **Sprint 4** | — | Validar calidad integral y publicar versión final | 2 | **T4.7** | Pruebas End-to-End, Corrección de Bugs y Despliegue Final | Ejecutar pruebas integrales de extremo a extremo (estudiante y psicólogo) contra el entorno real, corregir defectos detectados y verificar el despliegue final de frontend y backend. | 5h | Ravello, Luciana (`Lucyrcar-ID`) | Done |
-#### 5.2.4.3. Aspect Leaders and Collaborators
 
 #### 5.2.4.4. Development Evidence for Sprint Review
 #### 5.2.4.5. Execution Evidence for Sprint Review
