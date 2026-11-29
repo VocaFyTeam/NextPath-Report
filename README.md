@@ -6193,8 +6193,41 @@ Se evidencia una correcta conexión del Frontend al Backend, ya que permitió al
 
 
 #### 5.2.4.6. Services Documentation Evidence for Sprint Review
+Durante el Sprint 4, se consolidó y verificó la documentación **OpenAPI** expuesta en el entorno desplegado en Microsoft Azure y visualizada mediante **Scalar UI**. Esta documentación reúne las rutas en *kebab-case*, los parámetros de consulta/ruta/cuerpo, los esquemas de recursos y los códigos de respuesta HTTP (`200`, `201`, `204`, `400`, `403`, `404`, `409` y `ProblemDetails`) correspondientes a los servicios publicados.
+
+##### Repositorio, Documentación y Commits de Sprint 4
+
+* **Repositorio de Web Services (Backend):** https://github.com/VocaFyTeam/NextPath-Platfomr-Api.git
+* **URL Base de la API Desplegada:** https://vocafy-nextpath-api-b6c8drehfra7apgk.brazilsouth-01.azurewebsites.net/
+* **URL de Documentación Interactiva (Scalar UI):** https://vocafy-nextpath-api-b6c8drehfra7apgk.brazilsouth-01.azurewebsites.net/scalar/v1
+* **URL de Especificación OpenAPI (JSON):** https://vocafy-nextpath-api-b6c8drehfra7apgk.brazilsouth-01.azurewebsites.net/openapi/v1.json
+
+##### Relación de Endpoints Documentados en OpenAPI / Scalar UI
+
+| **Endpoint / Recurso** | **Acciones (Verbo HTTP & Sintaxis)** | **Parámetros** | **Ejemplo y Explicación del Response** |
+| :--- | :--- | :--- | :--- |
+| **Vocational resources** (`/api/v1/resources`) | `GET /api/v1/resources`<br>`POST /api/v1/resources` | **Query (`GET`):** `psychologistId` (uuid, opc.), `category` (string, opc., ej. *Guía*, *Lectura recomendada*)<br>**Body (`POST`, req.):** `SaveVocationalResourceResource` | **200 OK (`GET`):** `[{ "id": "3fa85f64-5717-4562-b3fc-2c963f66afa6", "title": "Guía Vocacional", "category": "Guía" }]` — Lista los recursos ordenados del más reciente al más antiguo.<br>**201 Created (`POST`):** `{ "id": "...", "title": "...", "category": "Guía" }` — Registra el recurso asignado al psicólogo autenticado (o devuelve `403`/`409` en `ProblemDetails`). |
+| **Vocational resources** (`/api/v1/resources/{resourceId}`) | `GET /api/v1/resources/{resourceId}`<br>`PUT /api/v1/resources/{resourceId}`<br>`DELETE /api/v1/resources/{resourceId}` | **Path (req.):** `resourceId` (uuid)<br>**Body (`PUT`, req.):** `SaveVocationalResourceResource` | **200 OK (`GET`/`PUT`):** `{ "id": "...", "title": "Guía actualizada", "category": "Guía" }` — Obtiene o actualiza el recurso indicado.<br>**204 No Content (`DELETE`):** *(sin cuerpo)* — Elimina el recurso; responde `403` o `404` (`ProblemDetails`) si no procede. |
+| **Vocational resources — File** (`/api/v1/resources/{resourceId}/file`) | `GET /api/v1/resources/{resourceId}/file` | **Path (req.):** `resourceId` (uuid) | **200 OK:** Archivo binario (`application/octet-stream`) o JSON asociado — Descarga el archivo del recurso para el psicólogo propietario y sus estudiantes vinculados (`404` si no existe). |
+| **Tasks** (`/api/v1/tasks`) | `GET /api/v1/tasks`<br>`POST /api/v1/tasks` | **Query (`GET`):** `studentId` (uuid, opc.)<br>**Body (`POST`, req.):** `CreateStudentTaskResource` | **200 OK (`GET`):** `[{ "id": 1, "title": "Revisar plan vocacional", "status": "Pending" }]` — Devuelve las tareas del estudiante.<br>**201 Created (`POST`):** `{ "id": 2, "title": "Investigar carrera", "status": "Pending" }` — Crea una nueva tarea (`400` en `ProblemDetails` si es inválida). |
+| **Tasks — Progress** (`/api/v1/tasks/progress`) | `GET /api/v1/tasks/progress` | **Query (`GET`):** `studentId` (uuid, opc.) | **200 OK:** `{ "completedTasks": 3, "totalTasks": 5, "completionPercentage": 60 }` — Retorna el resumen de progreso vocacional (`VocationalProgressResource`). |
+| **Tasks — By ID** (`/api/v1/tasks/{taskId}`) | `GET /api/v1/tasks/{taskId}`<br>`PUT /api/v1/tasks/{taskId}`<br>`PATCH /api/v1/tasks/{taskId}` | **Path (req.):** `taskId` (int32)<br>**Body (`PUT`, req.):** `UpdateStudentTaskResource`<br>**Body (`PATCH`, req.):** `ChangeStudentTaskStatusResource` | **200 OK:** `{ "id": 1, "title": "Investigar carrera", "status": "Completed" }` — Consulta, edita o cambia el estado de la tarea (`400` o `404` en `ProblemDetails`). |
+| **Reports — Group comparison reports** (`/api/v1/group-comparison-reports`) | `GET /api/v1/group-comparison-reports`<br>`POST /api/v1/group-comparison-reports` | **Body (`POST`, req.):** `GenerateGroupComparisonReportResource` | **200 OK (`GET`):** `[{ "id": 1, "title": "Comparativa Grupo A vs B" }]` — Lista los reportes del psicólogo autenticado.<br>**201 Created (`POST`):** `{ "id": 2, "conclusions": "..." }` — Genera y devuelve el reporte comparativo entre grupos (`400`/`403`/`404` en `ProblemDetails`). |
+| **Reports — Group comparison report by ID** (`/api/v1/group-comparison-reports/{id}`) | `GET /api/v1/group-comparison-reports/{id}` | **Path (req.):** `id` (int32) | **200 OK:** `{ "id": 1, "title": "Comparativa Grupo A vs B", "conclusions": "..." }` — Obtiene el detalle del reporte por ID (`403`/`404` en `ProblemDetails`). |
+| **Student Monitoring — Student groups** (`/api/v1/student-groups`) | `GET /api/v1/student-groups`<br>`POST /api/v1/student-groups` | **Query (`GET`):** `psychologistId` (uuid, opc.)<br>**Body (`POST`, req.):** `CreateStudentGroupResource` | **200 OK (`GET`):** `[{ "id": 1, "name": "Grupo A" }]` — Lista los grupos del psicólogo autenticado.<br>**201 Created (`POST`):** `{ "id": 2, "name": "Grupo B" }` — Crea un nuevo grupo de estudiantes (`400`/`403`/`409` en `ProblemDetails`). |
+| **Student Monitoring — Student group by ID** (`/api/v1/student-groups/{id}`) | `GET /api/v1/student-groups/{id}` | **Path (req.):** `id` (int32) | **200 OK:** `{ "id": 1, "name": "Grupo A" }` — Devuelve la información del grupo consultado (`403`/`404` en `ProblemDetails`). |
+| **Student Monitoring — Professional observations** (`/api/v1/student-profiles/{profileId}/observations`) | `GET /api/v1/student-profiles/{profileId}/observations`<br>`POST /api/v1/student-profiles/{profileId}/observations` | **Path (req.):** `profileId` (int32)<br>**Body (`POST`, req.):** `CreateProfessionalObservationResource` | **200 OK (`GET`):** `[{ "id": 1, "note": "Seguimiento inicial", "createdAt": "2026-11-29T10:00:00Z" }]` — Lista las observaciones del más reciente al más antiguo.<br>**201 Created (`POST`):** `{ "id": 2, "note": "Avance sostenido" }` — Registra una observación permanente del psicólogo asignado (`400`/`403`/`404`). |
+| **Student Monitoring — Student profiles** (`/api/v1/student-profiles`) | `GET /api/v1/student-profiles`<br>`POST /api/v1/student-profiles` | **Query (`GET`):** `psychologistId` (uuid, opc.), `groupId` (int32/string, opc.), `studentId` (uuid, opc.)<br>**Body (`POST`, req.):** `CreateStudentProfileResource` | **200 OK (`GET`):** `[{ "id": 1, "groupId": 1, "flags": [] }]` — Lista los perfiles de estudiantes filtrados por grupo o alumno.<br>**201 Created (`POST`):** `{ "id": 2, "studentId": "..." }` — Abre y asigna el perfil histórico del estudiante (`400`/`403`/`404`/`409`). |
 
 
+##### Evidencias de Interacción con Datos de Muestra en Scalar UI
+
+* **Figura 5.X:** Vista general de **Scalar UI** sobre `vocafy-nextpath-api-b6c8drehfra7apgk.brazilsouth-01.azurewebsites.net/scalar/v1` mostrando los recursos documentados (`Vocational resources`, `Tasks`, `Reports - Group comparison reports`, `Student Monitoring`).
+![Azure App Service Dashboard](images/scalar.png)
+
+
+* **Figura 5.X:** Ejecución interactiva en **Scalar UI** enviando parámetros o cuerpos JSON de muestra y verificando el código de estado y la respuesta del servidor.
+ ![Prueba Interactiva en Scalar UI](images/test200ok.png)
 #### 5.2.4.7. Software Deployment Evidence for Sprint Review
 
 Durante el Sprint 4, las actividades de despliegue se enfocaron en consolidar la versión final en producción de **NextPath**, asegurando que los **RESTful Web Services** en Azure cuenten con la documentación interactiva de **Scalar UI** habilitada y que la **Frontend Web Application** esté publicada apuntando de forma estable a la API REST real (reemplazando por completo la API simulada del Sprint 2).
