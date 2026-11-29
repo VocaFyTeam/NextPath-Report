@@ -5877,6 +5877,7 @@ Las principales actividades de despliegue realizadas durante este Sprint incluye
 
 *  Interfaz de **Scalar UI** desplegada en producción sobre el dominio de Azure, evidenciando la disponibilidad de los endpoints de IAM, Assessments, Career Exploration, Counseling, Monitoring, Community y Resources.
   ![Swagger UI en Azure](images/api-evidencia.png)
+
 ### 5.2.4. Sprint 4
 
 ### 5.2.4.1. Sprint Planning 4
@@ -5935,7 +5936,9 @@ A continuación, se presenta la matriz LACX (Leadership-and-Collaboration Matrix
 <div align="center">
   <img src="images/sprintbacklog4.png" alt="sprint"><br><br>
 </div>
-**Evidencia del Board:**
+
+**Evidencia del Board:** 
+
 URL público del Board de Trello:
 https://trello.com/invite/b/6af4000b58f4ebe6ea0a7dec/ATTIdc2403d2f47ede80c8541a0c67dcaa489119E05A/nextpath
 
@@ -5951,7 +5954,243 @@ https://trello.com/invite/b/6af4000b58f4ebe6ea0a7dec/ATTIdc2403d2f47ede80c8541a0
 | **Sprint 4** | — | Validar calidad integral y publicar versión final | 2 | **T4.7** | Pruebas End-to-End, Corrección de Bugs y Despliegue Final | Ejecutar pruebas integrales de extremo a extremo (estudiante y psicólogo) contra el entorno real, corregir defectos detectados y verificar el despliegue final de frontend y backend. | 5h | Ravello, Luciana (`Lucyrcar-ID`) | Done |
 
 #### 5.2.4.4. Development Evidence for Sprint Review
+Durante el Sprint 4, el equipo trabajó colaborativamente en el repositorio NextPath-Platform-Api y en el repositorio NextPath-WebPage, aplicando GitFlow y utilizando la convención de Conventional Commits para registrar y organizar los cambios realizados durante las correciones a la web application o agregado de funcionalidades.
+
+A continuación, se muestra en detalle los commits realizados por cada miembro del equipo y organizados en una tabla.
+
+
+<table>
+  <thead>
+    <tr>
+      <th width="20%">Repository</th>
+      <th width="10%">Branch</th>
+      <th width="10%">Commit Id</th>
+      <th width="30%">Commit Message</th>
+      <th width="15%">Commit Message Body</th>
+      <th width="15%">Commited on (Date)</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>NextPath - Platform - Api</td>
+      <td>main</td>
+      <td>57f7742</td>
+      <td>fix: api from GEMINI</td>
+      <td>-</td>
+      <td>29/11/2026</td>
+    </tr>
+    <tr>
+      <td>NextPath - Platform - Api</td>
+      <td>main</td>
+      <td>6183a8d</td>
+      <td>fix: shorten test assignment constraint names and make migration resumable</td>
+      <td>-</td>
+      <td>29/11/2026</td>
+    </tr>
+    <tr>
+      <td>NextPath - Platform - Api</td>
+      <td>main</td>
+      <td>464ee11</td>
+      <td>fix: fix deployment workflow for NextPath API</td>
+      <td>-</td>
+      <td>29/11/2026</td>
+    </tr>
+    <tr>
+      <td>NextPath - Platform - Api</td>
+      <td>main</td>
+      <td>8376466</td>
+      <td>feat: implement student-psychologist linking</td>
+      <td>-</td>
+      <td>29/11/2026</td>
+    </tr>
+    <tr>
+      <td>NextPath - Platform - Api</td>
+      <td>main</td>
+      <td>cb2d613</td>
+      <td>feat: add Gemini question generation for vocational assessments</td>
+      <td>-</td>
+      <td>29/11/2026</td>
+    </tr>
+    <tr>
+      <td>NextPath - Platform - Api</td>
+      <td>main</td>
+      <td>8155b08</td>
+      <td>feat : add migrations</td>
+      <td>-</td>
+      <td>27/11/2026</td>
+    </tr>
+    <tr>
+      <td>NextPath - Platform - Api</td>
+      <td>main</td>
+      <td>a362ee9</td>
+      <td>feat add: migration</td>
+      <td>-</td>
+      <td>27/11/2026</td>
+    </tr>
+    <tr>
+      <td>NextPath - Platform - Api</td>
+      <td>main</td>
+      <td>026a1bf</td>
+      <td>feat: add migration congif</td>
+      <td>-</td>
+      <td>27/11/2026</td>
+    </tr>
+    <tr>
+      <td>NextPath - WebPage</td>
+      <td>main</td>
+      <td>132fb85</td>
+      <td>feat: fix chats connection</td>
+      <td>-</td>
+      <td>29/11/2026</td>
+    </tr>
+    <tr>
+      <td>NextPath - WebPage</td>
+      <td>main</td>
+      <td>55b9aeb</td>
+      <td>feat: fix connection with backend v1.0.2</td>
+      <td>-</td>
+      <td>29/11/2026</td>
+    </tr>
+    <tr>
+      <td>NextPath - WebPage</td>
+      <td>main</td>
+      <td>dea3c2b</td>
+      <td>feat: fix connection with backend v1.0.1</td>
+      <td>-</td>
+      <td>29/11/2026</td>
+    </tr>
+    <tr>
+      <td>NextPath - WebPage</td>
+      <td>main</td>
+      <td>fb56817</td>
+      <td>feat: fix connection with backedn v1.0.0</td>
+      <td>-</td>
+      <td>29/11/2026</td>
+    </tr>
+    <tr>
+      <td>NextPath - WebPage</td>
+      <td>main</td>
+      <td>02e31d1</td>
+      <td>Comment out VITE_PLATFORM_API_URL in .env.development</td>
+      <td>-</td>
+      <td>29/11/2026</td>
+    </tr>
+    <tr>
+      <td>NextPath - WebPage</td>
+      <td>main</td>
+      <td>733d840</td>
+      <td>feat: implement student-psychologist linking</td>
+      <td>-</td>
+      <td>29/11/2026</td>
+    </tr>
+    <tr>
+      <td>NextPath - WebPage</td>
+      <td>main</td>
+      <td>af44265</td>
+      <td>feat: load vocational test questions from assessment versions</td>
+      <td>-</td>
+      <td>29/11/2026</td>
+    </tr>
+    <tr>
+      <td>NextPath - WebPage</td>
+      <td>main</td>
+      <td>8bc883c</td>
+      <td>chore: configure NextPath Azure API URL</td>
+      <td>-</td>
+      <td>28/11/2026</td>
+    </tr>
+  </tbody>
+</table>
+
+<br>
+
+<br>
+
+
 #### 5.2.4.5. Execution Evidence for Sprint Review
+
+En esta sección se explican y presentan los avances de implementación correspondientes al Sprint 4, cuyo alcance principal fue conectar la aplicación web de NextPath al API REST real, documentar los servicios RESTful mediante Scalar UI, realizar la evaluación heurística aplicando mejoras de usabilidad y ejecutar pruebas integrales y despliegue final de cierre.
+
+A continuación, se presentan las evidencias de ejecución de las acciones implementadas durante el Sprint 4.
+
+<br>
+
+
+**Conexión de la aplicación web de Next Path con la RESTful API:**
+
+**Sección: Alumnos**
+
+<p align="center"><img alt="Entrevista-Joaquin1.2" src="images/evidencia-iam.png" /></p>
+<p align="center"><i>Evidencia: IAM implementado y con su respectivo enlace de Frontend a Backend </i></p>
+
+Se evidencia una correcta conexión del Frontend al Backend para el bounded context de IAM, ya que permitió al usuario iniciar sesión con sus credenciales y se muestra el mensaje de red de "200 OK".
+
+<br>
+
+<p align="center"><img alt="Entrevista-Joaquin1.2" src="images/evidencia-get-vocational-tests.png" /></p>
+<p align="center"><i>Evidencia: Visualización de los tests vocacionales para el alumno </i></p>
+
+Se evidencia una correcta conexión del Frontend al Backend, ya que permitió al usuario estudiante visualizar los tests vocacionales disponibles y se muestra el mensaje de red de "200 OK".
+
+<br>
+
+<p align="center"><img alt="Entrevista-Joaquin1.2" src="images/evidencia-iniciar-test.png" /></p>
+<p align="center"><i>Evidencia: Capacidad de poder iniciar un test vocacional de parte del alumno </i></p>
+
+<br>
+
+<p align="center"><img alt="Entrevista-Joaquin1.2" src="images/evidencia-get-carreras.png" /></p>
+<p align="center"><i>Evidencia: Visualización de todas las carreras disponibles </i></p>
+
+<br>
+
+<p align="center"><img alt="Entrevista-Joaquin1.2" src="images/evidencia-get-psicologos.png" /></p>
+<p align="center"><i>Evidencia: Visualización de todos los psicólogos disponibles en la plataforma </i></p>
+
+<br>
+
+<p align="center"><img alt="Entrevista-Joaquin1.2" src="images/evidencia-get-mensajes.png" /></p>
+<p align="center"><i>Evidencia: Visualización de los mensajes existentes (de ser posible) </i></p>
+
+<br>
+
+<p align="center"><img alt="Entrevista-Joaquin1.2" src="images/evidencia-post-mensaje.png" /></p>
+<p align="center"><i>Evidencia: Capacidad de poder enviar un mensaje a un usuario psicólogo correctamente </i></p>
+
+<br>
+
+<br>
+
+
+**Sección: Psicólogos**
+<p align="center"><img alt="Entrevista-Joaquin1.2" src="images/evidencia-psicologo-solicitudes-recibidas.png" /></p>
+<p align="center"><i>Evidencia: Visualización de todas las solicitudes recibidas de parte de un usuario alumno hacia un usuario psicólogo </i></p>
+
+<br>
+
+<p align="center"><img alt="Entrevista-Joaquin1.2" src="images/evidencia-psicologo-get-recursosvocacionales.png" /></p>
+<p align="center"><i>Evidencia: Visualización de todos los recursos vocacionales (de existir estos mismos) del usuario psicológo </i></p>
+
+<br>
+
+
+<p align="center"><img alt="Entrevista-Joaquin1.2" src="images/evidencia-psicologo-generar-tests-con-ia.png" /></p>
+<p align="center"><i>Evidencia: Creación de un test vocacional con ayuda de la Inteligencia Artifical integrada en la aplicación </i></p>
+
+<br>
+
+
+<p align="center"><img alt="Entrevista-Joaquin1.2" src="images/evidencia-psicologo-publicar-test-hechoconia.png" /></p>
+<p align="center"><i>Evidencia: Correcta publicación de un test vocacional con ayuda de la Inteligencia Artifical integrada en la aplicación </i></p>
+
+<br>
+
+
+<br>
+
+
+
+
 
 #### 5.2.4.6. Services Documentation Evidence for Sprint Review
 
