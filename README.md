@@ -6063,6 +6063,65 @@ Datos del entrevistada:
 
 ### 5.3.3. Evaluaciones según heurísticas
 
+#### UX Heuristics & Principles Evaluation
+**Usability – Inclusive Design – Information Architecture**
+
+* **CARRERA:** Ingeniería de Software
+* **CURSO:** Aplicaciones Web
+* **PROFESORES:** Todos
+* **CLIENTE:** VocaFy
+* **SITE o APP A EVALUAR:** NextPath Web App & Landing Page
+
+#### TAREAS A EVALUAR
+El alcance de esta evaluación incluye la revisión de la usabilidad y experiencia de usuario a partir de las sesiones de validación (*Thinking Aloud* y entrevista semiestructurada) sobre las siguientes tareas y flujos clave de **NextPath**:
+
+* **T1: Navegación y realización del test vocacional / simulador de trayectorias**
+  Flujo de ingreso, exploración de la plataforma, realización de cuestionarios vocacionales dinámicos, consulta de resultados y simulación de trayectorias profesionales para estudiantes.
+* **T2: Exploración de carreras y gestión de favoritos / plan vocacional**
+  Búsqueda y revisión de opciones de carreras, guardado/consulta de carreras de interés y seguimiento de actividades del plan vocacional.
+* **T3: Monitoreo de estudiantes, reportes y programación de sesiones (rol psicólogo)**
+  Revisión de información de estudiantes, consulta de resultados vocacionales y reportes, programación de sesiones de orientación y guía del proceso de orientación vocacional.
+
+#### ESCALA DE SEVERIDAD
+Los errores y hallazgos serán puntuados tomando en cuenta la siguiente escala de severidad:
+
+| Nivel | Descripción |
+| :---: | :--- |
+| **1** | **Problema superficial:** puede ser fácilmente superado por el usuario o ocurre con muy poca frecuencia. No necesita ser arreglado a no ser que exista disponibilidad de tiempo. |
+| **2** | **Problema menor:** puede ocurrir un poco más frecuentemente o es un poco más difícil de superar para el usuario. Se le debería asignar una prioridad baja resolverlo de cara al siguiente *release*. |
+| **3** | **Problema mayor:** ocurre frecuentemente o los usuarios no son capaces de resolverlos. Es importante que sean corregidos y se les debe asignar una prioridad alta. |
+| **4** | **Problema muy grave:** un error de gran impacto que impide al usuario continuar con el uso de la herramienta. Es imperativo que sea corregido antes del lanzamiento. |
+
+#### TABLA RESUMEN
+
+| # | Problema / Hallazgo | Escala de severidad | Heurística / Principio violada(o) |
+| :---: | :--- | :---: | :--- |
+| **1** | Apartado de favoritos separado del flujo de exploración de carreras | 2 | Information Architecture (Agrupación lógica y cercanía); H7-Flexibilidad y eficiencia de uso |
+| **2** | Falta de indicaciones más claras y recomendaciones personalizadas para estudiantes | 2 | Inclusive Design (Claridad comunicativa y apoyo a distintos niveles); H1-Visibilidad del estado del sistema; H6-Reconocimiento antes que recuerdo |
+
+#### DESCRIPCIÓN DE PROBLEMAS
+
+**Problema 1: Apartado de favoritos separado del flujo de exploración de carreras**
+* **Severidad:** 2
+* **Descripción del problema:**
+  * Durante la validación con estudiantes (Joaquin Zavala, 17 años), se observó que aunque el flujo de actividades, la realización del test y la consulta de resultados son claros y satisfactorios, el apartado de *Favoritos* se percibe alejado del apartado de *Carreras*.
+  * Esto obliga al usuario a cambiar de sección o desplazarse más de lo necesario al revisar o gestionar las carreras que le interesan durante la exploración.
+* **Recomendación:**
+  * Acercar el acceso o enlace directo a *Favoritos* dentro de la vista de *Carreras* para agilizar la consulta de opciones guardadas sin interrumpir la exploración.
+* **Categorización:**
+  * **Problema en Information Architecture:** La relación entre explorar carreras y consultar las guardadas en favoritos requiere un salto adicional entre secciones en lugar de estar estrechamente vinculada en el flujo de exploración.
+  * **Problema en Heurística 7 (Flexibilidad y eficiencia de uso):** Falta un acceso directo más cercano que reduzca pasos a usuarios que revisan sus carreras favoritas mientras comparan opciones.
+
+**Problema 2: Falta de indicaciones más claras y recomendaciones personalizadas para estudiantes**
+* **Severidad:** 2
+* **Descripción del problema:**
+  * Desde la perspectiva de validación profesional (Silvia Herrera, 49 años, psicóloga), aunque el diseño, la organización, la navegación y las herramientas de seguimiento, resultados, reportes y programación de sesiones son intuitivas y útiles, se detectó que conviene reforzar las indicaciones y ofrecer recomendaciones más personalizadas para los estudiantes.
+  * Sin indicaciones más explícitas ni sugerencias adaptadas al perfil/avance del estudiante, el recorrido de orientación vocacional puede resultar menos guiado para quienes requieren mayor acompañamiento.
+* **Recomendación:**
+  * Incorporar indicaciones breves y claras en las etapas clave del proceso vocacional y mostrar recomendaciones personalizadas orientadas al estudiante como apoyo complementario al acompañamiento del psicólogo.
+* **Categorización:**
+  * **Problema en Inclusive Design:** Se puede fortalecer la claridad y el apoyo orientativo para estudiantes con distintos niveles de autonomía o necesidad de guía durante su proceso vocacional.
+  * **Problema en Heurística 1 (Visibilidad del estado del sistema) y Heurística 6 (Reconocimiento antes que recuerdo):** Orientaciones contextuales y recomendaciones visibles ayudan al usuario a identificar el siguiente paso y tomar decisiones sin depender solo de su propia iniciativa.
 ## 5.4. Video About-the-Product
 
 
