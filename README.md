@@ -5894,7 +5894,9 @@ Las principales actividades de despliegue realizadas durante este Sprint incluye
 <div align="center">
   <img src="images/sprintbacklog4.png" alt="sprint"><br><br>
 </div>
-**Evidencia del Board:**
+
+**Evidencia del Board:** 
+
 URL público del Board de Trello:
 https://trello.com/invite/b/6af4000b58f4ebe6ea0a7dec/ATTIdc2403d2f47ede80c8541a0c67dcaa489119E05A/nextpath
 
@@ -5911,6 +5913,156 @@ https://trello.com/invite/b/6af4000b58f4ebe6ea0a7dec/ATTIdc2403d2f47ede80c8541a0
 #### 5.2.4.3. Aspect Leaders and Collaborators
 
 #### 5.2.4.4. Development Evidence for Sprint Review
+Durante el Sprint 4, el equipo trabajó colaborativamente en el repositorio NextPath-Platform-Api y en el repositorio NextPath-WebPage, aplicando GitFlow y utilizando la convención de Conventional Commits para registrar y organizar los cambios realizados durante las correciones a la web application o agregado de funcionalidades.
+
+A continuación, se muestra en detalle los commits realizados por cada miembro del equipo y organizados en una tabla.
+
+
+<table>
+  <thead>
+    <tr>
+      <th width="20%">Repository</th>
+      <th width="10%">Branch</th>
+      <th width="10%">Commit Id</th>
+      <th width="30%">Commit Message</th>
+      <th width="15%">Commit Message Body</th>
+      <th width="15%">Commited on (Date)</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>NextPath - Platform - Api</td>
+      <td>main</td>
+      <td>57f7742</td>
+      <td>fix: api from GEMINI</td>
+      <td>-</td>
+      <td>29/11/2026</td>
+    </tr>
+    <tr>
+      <td>NextPath - Platform - Api</td>
+      <td>main</td>
+      <td>6183a8d</td>
+      <td>fix: shorten test assignment constraint names and make migration resumable</td>
+      <td>-</td>
+      <td>29/11/2026</td>
+    </tr>
+    <tr>
+      <td>NextPath - Platform - Api</td>
+      <td>main</td>
+      <td>464ee11</td>
+      <td>fix: fix deployment workflow for NextPath API</td>
+      <td>-</td>
+      <td>29/11/2026</td>
+    </tr>
+    <tr>
+      <td>NextPath - Platform - Api</td>
+      <td>main</td>
+      <td>8376466</td>
+      <td>feat: implement student-psychologist linking</td>
+      <td>-</td>
+      <td>29/11/2026</td>
+    </tr>
+    <tr>
+      <td>NextPath - Platform - Api</td>
+      <td>main</td>
+      <td>cb2d613</td>
+      <td>feat: add Gemini question generation for vocational assessments</td>
+      <td>-</td>
+      <td>29/11/2026</td>
+    </tr>
+    <tr>
+      <td>NextPath - Platform - Api</td>
+      <td>main</td>
+      <td>8155b08</td>
+      <td>feat : add migrations</td>
+      <td>-</td>
+      <td>27/11/2026</td>
+    </tr>
+    <tr>
+      <td>NextPath - Platform - Api</td>
+      <td>main</td>
+      <td>a362ee9</td>
+      <td>feat add: migration</td>
+      <td>-</td>
+      <td>27/11/2026</td>
+    </tr>
+    <tr>
+      <td>NextPath - Platform - Api</td>
+      <td>main</td>
+      <td>026a1bf</td>
+      <td>feat: add migration congif</td>
+      <td>-</td>
+      <td>27/11/2026</td>
+    </tr>
+    <tr>
+      <td>NextPath - WebPage</td>
+      <td>main</td>
+      <td>132fb85</td>
+      <td>feat: fix chats connection</td>
+      <td>-</td>
+      <td>29/11/2026</td>
+    </tr>
+    <tr>
+      <td>NextPath - WebPage</td>
+      <td>main</td>
+      <td>55b9aeb</td>
+      <td>feat: fix connection with backend v1.0.2</td>
+      <td>-</td>
+      <td>29/11/2026</td>
+    </tr>
+    <tr>
+      <td>NextPath - WebPage</td>
+      <td>main</td>
+      <td>dea3c2b</td>
+      <td>feat: fix connection with backend v1.0.1</td>
+      <td>-</td>
+      <td>29/11/2026</td>
+    </tr>
+    <tr>
+      <td>NextPath - WebPage</td>
+      <td>main</td>
+      <td>fb56817</td>
+      <td>feat: fix connection with backedn v1.0.0</td>
+      <td>-</td>
+      <td>29/11/2026</td>
+    </tr>
+    <tr>
+      <td>NextPath - WebPage</td>
+      <td>main</td>
+      <td>02e31d1</td>
+      <td>Comment out VITE_PLATFORM_API_URL in .env.development</td>
+      <td>-</td>
+      <td>29/11/2026</td>
+    </tr>
+    <tr>
+      <td>NextPath - WebPage</td>
+      <td>main</td>
+      <td>733d840</td>
+      <td>feat: implement student-psychologist linking</td>
+      <td>-</td>
+      <td>29/11/2026</td>
+    </tr>
+    <tr>
+      <td>NextPath - WebPage</td>
+      <td>main</td>
+      <td>af44265</td>
+      <td>feat: load vocational test questions from assessment versions</td>
+      <td>-</td>
+      <td>29/11/2026</td>
+    </tr>
+    <tr>
+      <td>NextPath - WebPage</td>
+      <td>main</td>
+      <td>8bc883c</td>
+      <td>chore: configure NextPath Azure API URL</td>
+      <td>-</td>
+      <td>28/11/2026</td>
+    </tr>
+  </tbody>
+</table>
+
+
+
 #### 5.2.4.5. Execution Evidence for Sprint Review
 
 #### 5.2.4.6. Services Documentation Evidence for Sprint Review
