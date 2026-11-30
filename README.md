@@ -6643,7 +6643,7 @@ Los errores y hallazgos serán puntuados tomando en cuenta la siguiente escala d
 **Repositorio del Backend (RESTful Web Services):** https://github.com/VocaFyTeam/NextPath-Platfomr-Api.git
 
 ## Enlaces de Despliegue y Documentación Interactiva
-* **URL de Landing Page:** https://vocafyteam.github.io/NextPath-WebPage/
+* **URL de Landing Page:** https://vocafyteam.github.io/NextPath-LandingPage/
 * **URL de WebApp:** https://vocafyteam.github.io/NextPath-WebPage/
 * **URL de la API simulada desplegada:** https://nextpath-mockups-api.onrender.com/
 * **Documentación interactiva de la API (Scalar UI):** https://vocafy-nextpath-api-b6c8drehfra7apgk.brazilsouth-01.azurewebsites.net/scalar/v1
