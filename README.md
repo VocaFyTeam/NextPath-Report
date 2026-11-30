@@ -65,10 +65,10 @@ Proyecto:
     <td><b>Primera Entrega (AV1)</b></td>
     <td>18/09/2026</td>
     <td>
-     Fernando Sebastian Pérez Bellido
+      Fernando Sebastian Pérez Bellido
       <br>
       <p></p>
-     Joaquin Cruzalegui Herrera
+      Joaquin Cruzalegui Herrera
       <br>
       <p></p>
       Miranda Cordova, Jesus Angel Yvan
@@ -82,29 +82,29 @@ Proyecto:
     <td>
       Capítulo I: 
       Introducción
-    <br>
+      <br>
       Capítulo II:
       Requirements Elicitation & Analysis
-    <br> 
+      <br> 
       Capítulo III: 
       Requirements Specification
-    <br>
+      <br>
       Capítulo IV:
-        Product Design
-    <br>
+      Product Design
+      <br>
       Capítulo V:
       Product Implementation, Validation & Deployment
-    <br>
+      <br>
     </td>
   </tr>
   <tr>
     <td><b>Segunda Entrega (TB1)</b></td>
     <td>09/10/2026</td>
     <td>
-     Fernando Sebastian Pérez Bellido
+      Fernando Sebastian Pérez Bellido
       <br>
       <p></p>
-     Joaquin Cruzalegui Herrera
+      Joaquin Cruzalegui Herrera
       <br>
       <p></p>
       Miranda Cordova, Jesus Angel Yvan
@@ -117,15 +117,74 @@ Proyecto:
     </td>
     <td>
       Corrección del reporte AV1
-    <br> 
+      <br> 
       Primera versión desplegada de Frontend Web Applications
-    <br>
+      <br>
       Capítulo V:
       Product Implementation, Validation & Deployment (sprint 2)
-    <br>
+      <br>
     </td>
   </tr>
-  </table>
+  <tr>
+    <td><b>Tercera Entrega (AV2)</b></td>
+    <td>13/11/2026</td>
+    <td>
+      Fernando Sebastian Pérez Bellido
+      <br>
+      <p></p>
+      Joaquin Cruzalegui Herrera
+      <br>
+      <p></p>
+      Miranda Cordova, Jesus Angel Yvan
+      <br>
+      <p></p>
+      Luciana Angelina Ravello Cárdenas
+      <br>
+      <p></p>
+      Alisee Muriel Torres Juárez
+    </td>
+    <td>
+      Corrección del reporte TB1
+      <br>
+      Implementación y despliegue de RESTful Web Services (Backend en .NET Core bajo DDD en Azure App Service)
+      <br>
+      Capítulo V:
+      Product Implementation, Validation & Deployment (sprint 3)
+      <br>
+    </td>
+  </tr>
+  <tr>
+    <td><b>Cuarta Entrega (TB2)</b></td>
+    <td>29/11/2026</td>
+    <td>
+      Fernando Sebastian Pérez Bellido
+      <br>
+      <p></p>
+      Joaquin Cruzalegui Herrera
+      <br>
+      <p></p>
+      Miranda Cordova, Jesus Angel Yvan
+      <br>
+      <p></p>
+      Luciana Angelina Ravello Cárdenas
+      <br>
+      <p></p>
+      Alisee Muriel Torres Juárez
+    </td>
+    <td>
+      Corrección del reporte AV2
+      <br>
+      Integración completa de Frontend Web Application con la API REST real y documentación OpenAPI con Scalar UI
+      <br>
+      Capítulo V:
+      Product Implementation, Validation & Deployment (sprint 4 y evaluaciones según heurísticas)
+      <br>
+      Capítulo VI:
+      Conclusiones y Recomendaciones
+      <br>
+    </td>
+  </tr>
+</table>
 
  ---
  # Project Report Collaboration Insights
@@ -150,6 +209,21 @@ El progreso quedó documentado en el Capítulo V: Product Implementation, Valida
 
 Para la gestión colaborativa se continuó utilizando GitHub, que permitió coordinar commits, organizar tareas y mantener un historial cronológico del avance. Las métricas de colaboración y el registro de versiones respaldan la participación activa de cada integrante, asegurando transparencia y trazabilidad en el desarrollo del proyecto
 
+**Avance 2 (AV2)**
+
+El equipo elaboró la actualización del Project Report de forma coordinada, distribuyendo la redacción, revisión de artefactos previos y actualización de secciones entre los integrantes. Cada participante aportó activamente en la documentación del avance, el ajuste de contenidos técnicos, la recopilación de evidencias, el control de formato y la verificación integral del informe antes de la entrega.
+
+En paralelo, se avanzó con la implementación y despliegue de los servicios RESTful del backend de NextPath en .NET Core bajo Domain-Driven Design y Clean Architecture, además de actualizar la Landing Page y la Web Application. Todo ello quedó documentado en el informe y respaldado en sus respectivos repositorios, incorporando evidencias de implementación, despliegue en la nube y validación funcional.
+
+Para la gestión colaborativa se empleó GitHub y Trello, herramientas que facilitaron el seguimiento de modificaciones mediante commits y ramas, la organización de las tareas del Sprint 3 y el respaldo cronológico del avance del reporte y del código. Asimismo, las métricas de colaboración, el registro de versiones y las secciones de evidencias sirven como constancia de la participación de cada integrante.
+
+**Trabajo Final (TB2)**
+
+El equipo realizó la revisión y corrección final del Project Report, afinando la redacción, consolidando el registro de versiones y reforzando la coherencia entre los capítulos para presentar un documento completo y alineado con los objetivos del curso. Esta versión final quedó registrada en el repositorio y consolida el cierre documental del proyecto.
+
+El progreso quedó documentado en el Capítulo V: Product Implementation, Validation & Deployment (Sprint 4 y evaluaciones según heurísticas), donde se detallan la integración de la Web Application con la API REST real, la documentación interactiva en Scalar UI, la evaluación heurística a partir de las entrevistas de validación y el despliegue final. Dicho capítulo evidencia la consolidación del sistema integrado y su alineación con las necesidades de estudiantes y psicólogos.
+
+Para la gestión colaborativa se continuó utilizando GitHub y Trello, lo que permitió coordinar commits, integrar cambios, ejecutar pruebas de extremo a extremo y mantener un historial cronológico del cierre del sprint. Las métricas de colaboración y el registro de versiones respaldan la participación activa de cada integrante, asegurando transparencia y trazabilidad hasta la entrega final.
 
 
 ---
@@ -188,6 +262,14 @@ del ABET – EAC - Student Outcome 3.
             <br>
             <p>Durante el proyecto, trabajé en equipo para poder contribuir de forma significativa al proceso entero de Big Picture Event Storming, mapeando los procesos del negocio con detalle. También hice grandes contribuciones en el Design Level Event Storming. </p>
             <br><br>
+		  <u>AV2: Luciana Ravello Cárdenas</u>
+		  <br>
+		  <p>Lideró la implementación de los endpoints de monitoreo de perfiles estudiantiles y reportes/analítica en el backend, articulando con el equipo la estructura de seguimiento clínico y la validación del sprint.</p>
+		  <br><br>
+		  <u>TB2: Luciana Ravello Cárdenas</u>
+		  <br>
+		  <p>Asumió el liderazgo de calidad y cierre del Sprint 4 (T4.7), coordinando las pruebas End-to-End, la resolución de incidencias y la verificación integral del sistema antes de la entrega final.</p>
+		  <br><br>
             <b></b><br>
             <u> Joaquin Cruzalegui Herrera AV1: Durante el proyecto NextPath asumí un liderazgo técnico compartido, coordinando con mis compañeros las principales decisiones de diseño del sistema. Guié al equipo en el modelado de los diagramas C4 (Contexto, Contenedores y Componentes) tomando como base nuestro EventStorming. </u>
 		  	<br><br>
@@ -197,16 +279,19 @@ del ABET – EAC - Student Outcome 3.
 			<u>Tb1: Jesus Angel Yvan Miranda Cordova</u>
 			<br>
 			<p>Asumí el liderazgo del módulo de exploración y simulación de carreras en el frontend de la Web Application, responsabilizándome del explorador con filtros y porcentaje de compatibilidad, la ficha detallada con favoritos, la tabla comparativa de hasta tres carreras y el simulador de futuro profesional. Tomé las decisiones de diseño de estas vistas en coordinación con el resto del equipo para mantener la coherencia con los módulos de test, comunidad y psicólogo.</p>
-<br><br>
+		  <u>AV2: Jesus Angel Yvan Miranda Cordova</u>
+            <br>
+            <p>Lideré la implementación backend de los contextos de CareerExploration y Tasks en .NET Core bajo DDD, definiendo las estructuras de endpoints y coordinando con el equipo la coherencia de contratos de datos para los flujos de exploración de carreras, favoritos y plan vocacional.</p>
+            <br><br>
+            <u>TB2: Jesus Angel Yvan Miranda Cordova</u>
+            <br>
+            <p>Ejercí un liderazgo técnico en la integración de los módulos de exploración de carreras, favoritos y plan vocacional/tareas de la Web Application con la API REST real desplegada, articulando con el equipo el ajuste de flujos y la validación de usuario.</p>
+            <br><br>
             <b></b><br>
             <u> Fernando Sebastian Perez Bellido AV1: Realice en conjunto la landing page, diagrama de componentes y parte del capitulo 5</u><br>
 		  	<u> Fernando Sebastian Perez Bellido TB1: Asumí el liderazgo para la parte de programación de la web application logrando integrar cada uno de los avances de mis compañeros y dando solución a los errores finales antes del despliegue total.</u><br>
             <br><br>
 		  <b></b><br>
-		  <u>Tb1: Luciana Angielina Ravello Cárdenas</u>
-		  <br>
-		  <p>Asumió un liderazgo compartido al exponer de forma clara en las reuniones de coordinación el progreso visual del frontend y la Landing Page. Explicó a sus compañeros de equipo qué capturas de pantalla (screenshots) y evidencias debían priorizarse para el informe.</p>
-		  <br><br>
         </td>
         <td>
             <u>AV1: Se desarrolló hasta el capitulo 5 en conjunto con la landing page y su despliegue</u><br>
@@ -227,6 +312,16 @@ del ABET – EAC - Student Outcome 3.
             <u>AV1: Luciana Ravello Cárdenas</u><br>
             <p>Logré crear y contribuir a un buen ambiente colaborativo cumpliendo con mis metas y objetivos a tiempo, como la realización de los dos tipos de event storming, las tags y el lenguaje ubiquo. </p>
             <br><br>
+			<u>Tb1: Luciana Angielina Ravello Cárdenas</u>
+		  <br>
+		  <p>Asumió un liderazgo compartido al exponer de forma clara en las reuniones de coordinación el progreso visual del frontend y la Landing Page. Explicó a sus compañeros de equipo qué capturas de pantalla (screenshots) y evidencias debían priorizarse para el informe.</p>
+		  <br><br>
+		  <u>AV2: Luciana Angielina Ravello Cárdenas</u><br>
+<p>Planificó y ejecutó las tareas asignadas del Sprint 3 (T3.11 y T3.12) dentro de las estimaciones, coordinando con los integrantes del equipo en GitHub y documentando avances de forma clara para cumplir los objetivos del sprint.</p>
+<br><br>
+<b></b><br>
+<u>TB2: Luciana Angielina Ravello Cárdenas</u><br>
+<p>Organizó y ejecutó las pruebas End-to-End y el seguimiento de correcciones del Sprint 4 (T4.7) junto con el equipo, asegurando el cumplimiento de las metas de estabilidad y entrega final.</p>
             <b></b><br>
             <u>Joaquin Cruzalegui AV1: Promoví un ambiente de trabajo abierto durante la planificación del Sprint 1, escuchando las propuestas de todos para estimar los Story Points y repartir las tareas de forma justa en la matriz LACX. Participé directamente en organizar las tareas del Sprint Backlog para construir la Landing Page y documentar la arquitectura, fijando metas y fechas claras de entrega. Gracias a la coordinación constante y al apoyo mutuo al revisar el código y los diagramas, logramos realizar grandes avances y desplegar la Landing Page</u>
 		  	<br><br>
@@ -236,15 +331,22 @@ del ABET – EAC - Student Outcome 3.
 <u>Tb1: Jesus Angel Yvan Miranda Cordova</u><br>
 <p>Planifiqué y ejecuté mis tareas del Sprint 2 (T3.1 y T3.2), cumpliendo las estimaciones definidas en el Sprint Backlog y las metas del sprint. Trabajé con el flujo de ramas y commits del equipo en GitHub y coordiné con mis compañeros el consumo de los recursos de carreras y favoritos de la API simulada, para integrar mi módulo sin afectar los demás.</p>
 <br><br>
-<b></b><br>
-<u>Tb1: Luciana Angielina Ravello Cárdenas </u><br>
-<p>Redactó las secciones de evidencias de desarrollo y ejecución (5.2.2.4 y 5.2.2.5). Se encargó de elaborar explicaciones detalladas y fáciles de entender para cada captura de pantalla del frontend, logrando que el lector comprenda la interacción del usuario. Además, documentó de forma clara y organizada la tabla de commits de GitHub, asegurando un registro profesional del esfuerzo del equipo sin afectar negativamente a nadie del equipo.</p>
+<u>AV2: Jesus Angel Yvan Miranda Cordova</u><br>
+<p>Planifiqué y completé mis tareas del Sprint 3 (T3.4, T3.5 y T3.6) dentro de las horas estimadas, gestionando ramas y commits en GitHub de forma ordenada y coordinando con el backend y el frontend para asegurar el funcionamiento de carreras, compatibilidad, simulador, favoritos y tareas.</p>
 <br><br>
+<u>TB2: Jesus Angel Yvan Miranda Cordova</u><br>
+<p>Planifiqué y ejecuté la integración de mis módulos en el Sprint 4 (T4.3) y participé en la validación con usuarios para cumplir los objetivos de integración real, usabilidad y cierre del sprint sin contratiempos en el trabajo grupal.</p>
+<br><br>
+<b></b><br>
+
 <b></b><br>
 
  <b></b><br>
             <u>Fernando Sebastian Perez Bellido AV1: colaboré en la realización de los diagramas de C4</u><br>
 			<u>Fernando Sebastian Perez BellidoTB1: Planifiqué y asumí el liderezgo de todo lo que viene a ser la codificación de las web application donde pude lograr una buena integración luego de los commits de mis compañeros y a asu vez dar soluciòn antes del debido despliegue a traves de ensayo y error.</u><br>
+            <br><br>
+            <u>Fernando Sebastian Perez Bellido TF:</u>
+            <p>Durante el Trabajo Final, planifiqué y ejecuté las tareas de desarrollo e integración de las funcionalidades asignadas, conectando las vistas y los stores del frontend con los endpoints del backend. También realicé ajustes y pruebas para corregir errores de comunicación, validar los flujos de generación y publicación de evaluaciones y asegurar el acceso adecuado a los recursos vocacionales. Además, trabajé en correcciones de la conexión del chat y en la gestión de archivos protegidos, incluyendo su carga y descarga.</p>
             <br><br>
         </td>
         <td>
