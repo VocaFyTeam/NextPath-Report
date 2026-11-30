@@ -792,6 +792,23 @@ Datos del entrevistado:
 **Resumen descriptivo:**
 La entrevista con Joaquin, un estudiante, muestra que investiga por su cuenta de forma básica ,ha dado algunos test por parte de su colegio, pero aun se siente inseguro con respecto a que carreras escoger y a su futuro. El considera que sería útil contar con una plataforma con IA, que le ayude a ampliar sus conocimientos sobre carreras que le podrían interesar.
 
+**Entrevista 3:**
+<br>
+**Entrevistador(a):** Alisee Muriel Torres Juárez
+
+Datos del entrevistado:
+* **Nombre:** Michelle
+* **Apellido:** Mendoza
+* **Edad:** 16 años
+* **Distrito:** Surco
+* **Timing:** 10:20
+<p align="center"><img alt="Entrevista-Michelle" src="images/entrevista_Michelle.png" /></p>
+<p align="center"><i>Evidencia de entrevista: Michelle </i></p>
+
+**Resumen descriptivo:**
+
+La entrevista con Michelle, una estudiante de 16 años, muestra que se siente confundida y presionada por elegir carrera este año. Para ella, los test tradicionales son aburridos y lentos, por lo que prefiere herramientas accesibles con IA que hagan el proceso más dinámico, sin dejar de lado el acompañamiento de un psicólogo para tomar una decisión segura.
+
 **Segmento 2: PSICÓLOGOS**
 <br>
 
@@ -813,7 +830,7 @@ La experta Silvia sostiene que los test vocacionales tradicionales presentan lim
 
 Frente a este escenario, Silvia propone la incorporación de la Inteligencia Artificial (IA) y los medios digitales como un soporte técnico valioso dentro de la orientación. Sin embargo, enfatiza que estas soluciones tecnológicas deben funcionar como herramientas complementarias y nunca como un reemplazo de la labor profesional del psicólogo, debiendo integrarse siempre bajo el marco del criterio, la contención y el acompañamiento clínico.
 
-**Entrevista 1:**
+**Entrevista 2:**
 **Entrevistador(a):** >Fernando Sebastián Pérez Bellido
 
 Datos del entrevistado:
@@ -831,7 +848,25 @@ El psicólogo Víctor Paz señala que los test vocacionales convencionales prese
 
 Ante este panorama, considera que una aplicación interactiva y las herramientas digitales son apoyos bienvenidos tanto para el estudiante como para el profesional. No obstante, subraya que estas plataformas deben funcionar como un complemento y no como un reemplazo, siendo indispensable la asesoría personalizada del psicólogo para contrastar las respuestas cuantitativas con el testimonio y el sentir genuino de la persona.
 
+**Entrevista 3:**
+<br>
+**Entrevistador(a):** Alisee Muriel Torres Juárez
+
+Datos del entrevistado:
+* **Nombre:** Fabián
+* **Apellido:** García
+* **Edad:** 26 años
+* **Distrito:** Surco
+* **Timing:** 31:20
+<p align="center"><img alt="Entrevista-Fabian" src="images/entrevista_Fabian.png" /></p>
+<p align="center"><i>Evidencia de entrevista: Fabian </i></p>
+
+**Resumen descriptivo:**
+
+El psicólogo Fabián García sostiene que los test vocacionales tradicionales sufren de obsolescencia operativa: al ser estáticos, extenuantes y lentos de procesar, generan aburrimiento y frustración en los estudiantes, lo que puede distorsionar los diagnósticos. Ante esto, García plantea que la integración de inteligencia artificial no reemplaza la empatía ni la contención humana del profesional, sino que optimiza drásticamente los tiempos de evaluación. De este modo, la tecnología sirve como un catalizador para cruzar de manera precisa los rasgos del estudiante (intereses, habilidades y personalidad) con la realidad del mercado laboral actual, reduciendo el desajuste de expectativas y la deserción académica.
+
 **Enlace del video:** [Ver grabación aquí](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202411261_upc_edu_pe/IQC7ixQ3sUbPSo3fHhyXFmKiAdRbTO0KwG08G-QHDK8I3oY?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=KupKxd)
+
 ### 2.2.3. Análisis de entrevistas
 ### Análisis General de Entrevistas a Estudiantes
 Los estudiantes presentan un panorama de desorientación e inseguridad marcado por la falta de un acompañamiento vocacional efectivo, pues consideran que la orientación brindada por sus colegios y los test convencionales son deficientes, ambiguos o insuficientes para tomar una decisión clara. Esta carencia los expone a una sobrecarga de información confusa y poco confiable en internet, lo que genera estados emocionales de ansiedad y presión frente a su futuro profesional. Ante esta problemática, surge la necesidad de contar con herramientas tecnológicas avanzadas, como NetPath, que entregue respuestas sobre carreras concretas y faciliten un proceso de exploración más estructurado, accesible y adaptado a sus intereses reales. 
@@ -6264,7 +6299,31 @@ Las principales acciones de despliegue realizadas en este sprint comprenden:
 *  Configuración de entorno de producción de la **Web Application** apuntando a la API REST real y vista de la aplicación desplegada operando con datos reales.
  
 
-#### 5.2.4.8. Team Collaboration Insights during Sprint
+### 5.2.4.8. Team Collaboration Insights during Sprint 4
+
+#### Dinámica de trabajo
+
+Durante el Sprint 4, el equipo **VocaFyTeam** mantuvo la metodología **GitFlow** y la política de colaboración refinada en los sprints anteriores, administrando la incorporación de código a través de *Pull Requests* hacia la rama `develop` y su posterior consolidación en `main`. Se utilizaron convenciones de **Conventional Commits** (`feat:`, `fix:`, `chore:`) para garantizar la trazabilidad de los cambios tanto en la API en C# (`NextPath-Platfomr-Api`) como en la aplicación web en Vue (`NextPath-WebPage`). La coordinación de tareas y el seguimiento del backlog de **22 Story Points** se realizaron activamente a través del tablero de Trello.
+
+El objetivo central de la colaboración durante este sprint fue conectar la interfaz frontend con la API REST real desplegada en Microsoft Azure, implementar la generación asistida por IA (Gemini) para evaluaciones vocacionales, documentar los servicios en Scalar UI, y ejecutar la evaluación heurística UX y las pruebas integrales de extremo a extremo previa al despliegue de cierre.
+
+#### Aporte por integrante (Sprint 4)
+
+| Integrante | GitHub | Aporte principal en el Sprint 4 | Commits destacados (Backend / Frontend) | Pull Requests e Integración |
+| :--- | :--- | :--- | :--- | :--- |
+| **Cruzalegui Herrera, Joaquin** | `JoaquinCruzalegui` | Liderazgo en el bounded context de IAM y la funcionalidad de vinculación estudiante-psicólogo, así como la integración web de Assessments y Comunidad. | `feat: implement student-psychologist linking` (commit `8376466` en API y `733d840` en WebPage). | Creación y merge de PR #16 en API y PR #9 en WebPage. Liderazgo LACX en IAM/Vinculación. |
+| **Pérez Bellido, Fernando Sebastián** | `FernBellido22` | Integración de IAM y recursos con la API real, desarrollo de borradores y cuestionarios vocacionales con Gemini AI, configuración de Scalar UI, corrección de conexiones de chats y ajuste de URLs de entorno API. | Commits `57f7742` (`fix: api from GEMINI`), `6183a8d`, `37925fc`, `cb2d613`, `132fb85`, `55b9aeb`, `dea3c2b`, `fb56817`, `af44265` y `8bc883c`. | Autoría y merge de PRs #14, #16, #17 y #19 en API y PR #10 en WebPage. Liderazgo LACX en Assessments / Gemini AI. |
+| **Miranda Cordova, Jesus Angel Yvan** | `Jesus-Miranda-678` | Integración de exploración de carreras, favoritos y tareas con la API REST, automatización de migraciones de base de datos en Azure, configuración de workflows CI/CD y evaluación heurística de usabilidad UX. | Commits `8155b08` (`feat : add migrations`), `180967f`, `a362ee9`, `026a1bf`, `419e387` y `563fa34`. | Revisión y aprobación de Pull Requests #15, #17 y #19 en API y PR #9 en WebPage. |
+| **Torres Juárez, Alisee Muriel** | `lLisee1` | Conexión e integración entre la aplicación web y los controladores REST de Counseling (orientación) y Monitoring (expedientes de seguimiento y grupos de estudiantes). | Colaboración en el consumo de endpoints de agendamiento y monitoreo de estudiantes. | Rol de colaboradora (C) en la matriz LACX para IAM, Counseling y Assessments. |
+| **Ravello Cárdenas, Luciana Angelina** | `Lucyrcar-ID` | Ejecución de pruebas integrales de extremo a extremo (E2E) para los flujos de estudiante y psicólogo, corrección de bugs visuales y validación final de la plataforma publicada. | Pruebas integrales de funcionamiento y validación del despliegue en Azure y GitHub Pages. | Rol de colaboradora (C) en la matriz LACX y responsable de la tarea T4.7 de cierre. |
+
+#### Lecciones aprendidas y acuerdos de integración
+
+1. **Manejo de variables de entorno y CORS:** El reemplazo de los servicios *mock* por la API real en Azure requirió estandarizar la configuración en `.env.development` y en el cliente HTTP del frontend para evitar fallos de conexión entre `NextPath-WebPage` y la URL pública de Azure.
+2. **Migraciones resumibles en la canalización CI/CD:** Para evitar interrupciones durante el despliegue automático en Azure App Service, se estructuraron migraciones de Entity Framework Core resumibles e idempotentes en la canalización de GitHub Actions.
+3. **Validación interactiva con Scalar UI:** Implementar Scalar UI permitió probar los contratos OpenAPI, esquemas DTO y códigos de estado HTTP (`200`, `201`, `204`, `400`, `404`, etc.) antes de conectar los componentes de Vue.js.
+4. **Protección de ramas y flujo GitFlow:** Mantener la regla de no realizar *pushes* directos a `develop` o `main` y requerir revisiones cruzadas de *Pull Requests* previno conflictos de integración y garantizó un *build* estable en producción.
+
 ## 5.3. Validation Interviews
 
 ### 5.3.1. Diseño de Entrevistas
