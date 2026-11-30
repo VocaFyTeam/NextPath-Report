@@ -207,6 +207,9 @@ del ABET – EAC - Student Outcome 3.
 		  <br>
 		  <p>Asumió un liderazgo compartido al exponer de forma clara en las reuniones de coordinación el progreso visual del frontend y la Landing Page. Explicó a sus compañeros de equipo qué capturas de pantalla (screenshots) y evidencias debían priorizarse para el informe.</p>
 		  <br><br>
+            <u>Fernando Sebastian Perez Bellido TF:</u>
+            <p>Durante el Trabajo Final, contribuí al liderazgo técnico del equipo desarrollando e integrando funcionalidades del frontend y backend de NextPath. Implementé el módulo que permite a los psicólogos generar evaluaciones vocacionales con inteligencia artificial, gestionar y editar borradores, asignar estudiantes y publicar los tests. Asimismo, integré en el backend el servicio de generación con Gemini, incorporando validaciones, reintentos controlados y manejo de errores para asegurar un flujo estable.</p>
+            <br><br>
         </td>
         <td>
             <u>AV1: Se desarrolló hasta el capitulo 5 en conjunto con la landing page y su despliegue</u><br>
@@ -245,6 +248,9 @@ del ABET – EAC - Student Outcome 3.
  <b></b><br>
             <u>Fernando Sebastian Perez Bellido AV1: colaboré en la realización de los diagramas de C4</u><br>
 			<u>Fernando Sebastian Perez BellidoTB1: Planifiqué y asumí el liderezgo de todo lo que viene a ser la codificación de las web application donde pude lograr una buena integración luego de los commits de mis compañeros y a asu vez dar soluciòn antes del debido despliegue a traves de ensayo y error.</u><br>
+            <br><br>
+            <u>Fernando Sebastian Perez Bellido TF:</u>
+            <p>Durante el Trabajo Final, planifiqué y ejecuté las tareas de desarrollo e integración de las funcionalidades asignadas, conectando las vistas y los stores del frontend con los endpoints del backend. También realicé ajustes y pruebas para corregir errores de comunicación, validar los flujos de generación y publicación de evaluaciones y asegurar el acceso adecuado a los recursos vocacionales. Además, trabajé en correcciones de la conexión del chat y en la gestión de archivos protegidos, incluyendo su carga y descarga.</p>
             <br><br>
         </td>
         <td>
