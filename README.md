@@ -276,6 +276,10 @@ del ABET – EAC - Student Outcome 3.
 		  	<u> Joaquin Cruzalegui Herrera Tb1: Durante este avance de NextPath ejercí un liderazgo técnico y metodológico compartido: redacté el Sprint Planning y elaboré la matriz Aspect Leaders and Collaborators (LACX) para distribuir los roles del equipo, además de liderar en el código frontend la implementación modular y estructurada de los módulos de IAM y Counseling. </u>
 		  	<br>
             <br><br><b></b><br>
+			<u>AV2: Joaquin Cruzalegui Herrera</u>
+			<br>
+			<p>Durante este avance de NextPath, asumí la responsabilidad del desarrollo de los Bounded Contexts de Assessments y Community en el backend, siguiendo los principios de Domain-Driven Design (DDD). Además, contribuí a la organización del Sprint 3 mediante la elaboración del Sprint Planning y la matriz Aspect Leaders and Collaborators (LACX), coordinando con mis compañeros la distribución de responsabilidades y manteniendo una estructura de trabajo acorde con la arquitectura del proyecto.</p>
+			<br><br>
 			<u>Tb1: Jesus Angel Yvan Miranda Cordova</u>
 			<br>
 			<p>Asumí el liderazgo del módulo de exploración y simulación de carreras en el frontend de la Web Application, responsabilizándome del explorador con filtros y porcentaje de compatibilidad, la ficha detallada con favoritos, la tabla comparativa de hasta tres carreras y el simulador de futuro profesional. Tomé las decisiones de diseño de estas vistas en coordinación con el resto del equipo para mantener la coherencia con los módulos de test, comunidad y psicólogo.</p>
