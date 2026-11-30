@@ -292,8 +292,7 @@ del ABET – EAC - Student Outcome 3.
 		  	<u> Fernando Sebastian Perez Bellido TB1: Asumí el liderazgo para la parte de programación de la web application logrando integrar cada uno de los avances de mis compañeros y dando solución a los errores finales antes del despliegue total.</u><br>
             <br><br>
 		  <b></b><br>
-		  
-<br><br>
+
         </td>
         <td>
             <u>AV1: Se desarrolló hasta el capitulo 5 en conjunto con la landing page y su despliegue</u><br>
@@ -346,6 +345,9 @@ del ABET – EAC - Student Outcome 3.
  <b></b><br>
             <u>Fernando Sebastian Perez Bellido AV1: colaboré en la realización de los diagramas de C4</u><br>
 			<u>Fernando Sebastian Perez BellidoTB1: Planifiqué y asumí el liderezgo de todo lo que viene a ser la codificación de las web application donde pude lograr una buena integración luego de los commits de mis compañeros y a asu vez dar soluciòn antes del debido despliegue a traves de ensayo y error.</u><br>
+            <br><br>
+            <u>Fernando Sebastian Perez Bellido TF:</u>
+            <p>Durante el Trabajo Final, planifiqué y ejecuté las tareas de desarrollo e integración de las funcionalidades asignadas, conectando las vistas y los stores del frontend con los endpoints del backend. También realicé ajustes y pruebas para corregir errores de comunicación, validar los flujos de generación y publicación de evaluaciones y asegurar el acceso adecuado a los recursos vocacionales. Además, trabajé en correcciones de la conexión del chat y en la gestión de archivos protegidos, incluyendo su carga y descarga.</p>
             <br><br>
         </td>
         <td>
