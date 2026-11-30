@@ -279,6 +279,8 @@ del ABET – EAC - Student Outcome 3.
 			<u>Joaquin Cruzalegui Herrera AV2: Durante este avance de NextPath, asumí la responsabilidad del desarrollo de los Bounded Contexts de Assessments y Community en el backend, siguiendo los principios de Domain-Driven Design (DDD). Además, contribuí a la organización del Sprint 3 mediante la elaboración del Sprint Planning y la matriz Aspect Leaders and Collaborators (LACX), coordinando con mis compañeros la distribución de responsabilidades y manteniendo una estructura de trabajo acorde con la arquitectura del proyecto.</u>
 			<br>
 			<br><br>
+		  <u>Joaquin Cruzalegui Herrera AV2: Durante el Sprint 4, lideré la implementación del flujo de vinculación entre estudiantes y psicólogos en el frontend y el backend de NextPath. Integré el envío y la gestión de solicitudes con la API y agregué una validación para que solo se puedan programar sesiones cuando exista una vinculación activa. Presenté los cambios en dos Pull Requests, uno por repositorio, para que mis compañeros pudieran revisarlos antes de integrarlos.</u><br>
+		<br><br>
 			<u>Tb1: Jesus Angel Yvan Miranda Cordova</u>
 			<br>
 			<p>Asumí el liderazgo del módulo de exploración y simulación de carreras en el frontend de la Web Application, responsabilizándome del explorador con filtros y porcentaje de compatibilidad, la ficha detallada con favoritos, la tabla comparativa de hasta tres carreras y el simulador de futuro profesional. Tomé las decisiones de diseño de estas vistas en coordinación con el resto del equipo para mantener la coherencia con los módulos de test, comunidad y psicólogo.</p>
@@ -331,8 +333,9 @@ del ABET – EAC - Student Outcome 3.
 		  	<u> Joaquin Cruzalegui Herrera Tb1: Fomenté un entorno colaborativo y ordenado durante la planificación del nuevo sprint, estructurando el Sprint Planning y definiendo metas claras mediante la matriz LACX para repartir los módulos frontend de forma equitativa. Planifiqué y ejecuté las tareas correspondientes a la arquitectura e integración de los módulos de IAM y Counseling, coordinando con el equipo el versionado de ramas y commits en GitHub para asegurar el cumplimiento de los objetivos y la estabilidad de la plataforma web. </u>
             <br><br>
 		  <u>Joaquin Cruzalegui Herrera AV2: Durante este avance de NextPath, asumí la responsabilidad del desarrollo de los Bounded Contexts de Assessments y Community en el backend, siguiendo los principios de Domain-Driven Design (DDD). Además, contribuí a la organización del Sprint 3 mediante la elaboración del Sprint Planning y la matriz Aspect Leaders and Collaborators (LACX), coordinando con mis compañeros la distribución de responsabilidades y manteniendo una estructura de trabajo acorde con la arquitectura del proyecto.</u>
-			<br>
-		  <b></b><br>
+			<br><br>
+		  <u>Joaquin Cruzalegui Herrera AV2: Contribuí a la planificación del Sprint 4 redactando el Sprint Planning y actualizando la matriz Aspect Leaders and Collaborators para dejar claro quién lideró cada aspecto y quiénes colaboraron. Organicé mi trabajo en ramas separadas para el frontend y el backend. Antes de abrir los Pull Requests, comprobé que el backend compilara y que Entity Framework no detectara cambios pendientes en el modelo. Así dejé mi aporte listo para la revisión del equipo.</u><br>
+<br><br>
 <u>Tb1: Jesus Angel Yvan Miranda Cordova</u><br>
 <p>Planifiqué y ejecuté mis tareas del Sprint 2 (T3.1 y T3.2), cumpliendo las estimaciones definidas en el Sprint Backlog y las metas del sprint. Trabajé con el flujo de ramas y commits del equipo en GitHub y coordiné con mis compañeros el consumo de los recursos de carreras y favoritos de la API simulada, para integrar mi módulo sin afectar los demás.</p>
 <br><br>
