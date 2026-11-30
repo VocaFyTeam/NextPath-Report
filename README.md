@@ -65,10 +65,10 @@ Proyecto:
     <td><b>Primera Entrega (AV1)</b></td>
     <td>18/09/2026</td>
     <td>
-     Fernando Sebastian Pérez Bellido
+      Fernando Sebastian Pérez Bellido
       <br>
       <p></p>
-     Joaquin Cruzalegui Herrera
+      Joaquin Cruzalegui Herrera
       <br>
       <p></p>
       Miranda Cordova, Jesus Angel Yvan
@@ -82,29 +82,29 @@ Proyecto:
     <td>
       Capítulo I: 
       Introducción
-    <br>
+      <br>
       Capítulo II:
       Requirements Elicitation & Analysis
-    <br> 
+      <br> 
       Capítulo III: 
       Requirements Specification
-    <br>
+      <br>
       Capítulo IV:
-        Product Design
-    <br>
+      Product Design
+      <br>
       Capítulo V:
       Product Implementation, Validation & Deployment
-    <br>
+      <br>
     </td>
   </tr>
   <tr>
     <td><b>Segunda Entrega (TB1)</b></td>
     <td>09/10/2026</td>
     <td>
-     Fernando Sebastian Pérez Bellido
+      Fernando Sebastian Pérez Bellido
       <br>
       <p></p>
-     Joaquin Cruzalegui Herrera
+      Joaquin Cruzalegui Herrera
       <br>
       <p></p>
       Miranda Cordova, Jesus Angel Yvan
@@ -117,15 +117,74 @@ Proyecto:
     </td>
     <td>
       Corrección del reporte AV1
-    <br> 
+      <br> 
       Primera versión desplegada de Frontend Web Applications
-    <br>
+      <br>
       Capítulo V:
       Product Implementation, Validation & Deployment (sprint 2)
-    <br>
+      <br>
     </td>
   </tr>
-  </table>
+  <tr>
+    <td><b>Tercera Entrega (AV2)</b></td>
+    <td>13/11/2026</td>
+    <td>
+      Fernando Sebastian Pérez Bellido
+      <br>
+      <p></p>
+      Joaquin Cruzalegui Herrera
+      <br>
+      <p></p>
+      Miranda Cordova, Jesus Angel Yvan
+      <br>
+      <p></p>
+      Luciana Angelina Ravello Cárdenas
+      <br>
+      <p></p>
+      Alisee Muriel Torres Juárez
+    </td>
+    <td>
+      Corrección del reporte TB1
+      <br>
+      Implementación y despliegue de RESTful Web Services (Backend en .NET Core bajo DDD en Azure App Service)
+      <br>
+      Capítulo V:
+      Product Implementation, Validation & Deployment (sprint 3)
+      <br>
+    </td>
+  </tr>
+  <tr>
+    <td><b>Cuarta Entrega (TB2)</b></td>
+    <td>29/11/2026</td>
+    <td>
+      Fernando Sebastian Pérez Bellido
+      <br>
+      <p></p>
+      Joaquin Cruzalegui Herrera
+      <br>
+      <p></p>
+      Miranda Cordova, Jesus Angel Yvan
+      <br>
+      <p></p>
+      Luciana Angelina Ravello Cárdenas
+      <br>
+      <p></p>
+      Alisee Muriel Torres Juárez
+    </td>
+    <td>
+      Corrección del reporte AV2
+      <br>
+      Integración completa de Frontend Web Application con la API REST real y documentación OpenAPI con Scalar UI
+      <br>
+      Capítulo V:
+      Product Implementation, Validation & Deployment (sprint 4 y evaluaciones según heurísticas)
+      <br>
+      Capítulo VI:
+      Conclusiones y Recomendaciones
+      <br>
+    </td>
+  </tr>
+</table>
 
  ---
  # Project Report Collaboration Insights
@@ -150,6 +209,21 @@ El progreso quedó documentado en el Capítulo V: Product Implementation, Valida
 
 Para la gestión colaborativa se continuó utilizando GitHub, que permitió coordinar commits, organizar tareas y mantener un historial cronológico del avance. Las métricas de colaboración y el registro de versiones respaldan la participación activa de cada integrante, asegurando transparencia y trazabilidad en el desarrollo del proyecto
 
+**Avance 2 (AV2)**
+
+El equipo elaboró la actualización del Project Report de forma coordinada, distribuyendo la redacción, revisión de artefactos previos y actualización de secciones entre los integrantes. Cada participante aportó activamente en la documentación del avance, el ajuste de contenidos técnicos, la recopilación de evidencias, el control de formato y la verificación integral del informe antes de la entrega.
+
+En paralelo, se avanzó con la implementación y despliegue de los servicios RESTful del backend de NextPath en .NET Core bajo Domain-Driven Design y Clean Architecture, además de actualizar la Landing Page y la Web Application. Todo ello quedó documentado en el informe y respaldado en sus respectivos repositorios, incorporando evidencias de implementación, despliegue en la nube y validación funcional.
+
+Para la gestión colaborativa se empleó GitHub y Trello, herramientas que facilitaron el seguimiento de modificaciones mediante commits y ramas, la organización de las tareas del Sprint 3 y el respaldo cronológico del avance del reporte y del código. Asimismo, las métricas de colaboración, el registro de versiones y las secciones de evidencias sirven como constancia de la participación de cada integrante.
+
+**Trabajo Final (TB2)**
+
+El equipo realizó la revisión y corrección final del Project Report, afinando la redacción, consolidando el registro de versiones y reforzando la coherencia entre los capítulos para presentar un documento completo y alineado con los objetivos del curso. Esta versión final quedó registrada en el repositorio y consolida el cierre documental del proyecto.
+
+El progreso quedó documentado en el Capítulo V: Product Implementation, Validation & Deployment (Sprint 4 y evaluaciones según heurísticas), donde se detallan la integración de la Web Application con la API REST real, la documentación interactiva en Scalar UI, la evaluación heurística a partir de las entrevistas de validación y el despliegue final. Dicho capítulo evidencia la consolidación del sistema integrado y su alineación con las necesidades de estudiantes y psicólogos.
+
+Para la gestión colaborativa se continuó utilizando GitHub y Trello, lo que permitió coordinar commits, integrar cambios, ejecutar pruebas de extremo a extremo y mantener un historial cronológico del cierre del sprint. Las métricas de colaboración y el registro de versiones respaldan la participación activa de cada integrante, asegurando transparencia y trazabilidad hasta la entrega final.
 
 
 ---
@@ -188,25 +262,41 @@ del ABET – EAC - Student Outcome 3.
             <br>
             <p>Durante el proyecto, trabajé en equipo para poder contribuir de forma significativa al proceso entero de Big Picture Event Storming, mapeando los procesos del negocio con detalle. También hice grandes contribuciones en el Design Level Event Storming. </p>
             <br><br>
+		  <u>AV2: Luciana Ravello Cárdenas</u>
+		  <br>
+		  <p>Lideró la implementación de los endpoints de monitoreo de perfiles estudiantiles y reportes/analítica en el backend, articulando con el equipo la estructura de seguimiento clínico y la validación del sprint.</p>
+		  <br><br>
+		  <u>TB2: Luciana Ravello Cárdenas</u>
+		  <br>
+		  <p>Asumió el liderazgo de calidad y cierre del Sprint 4 (T4.7), coordinando las pruebas End-to-End, la resolución de incidencias y la verificación integral del sistema antes de la entrega final.</p>
+		  <br><br>
             <b></b><br>
             <u> Joaquin Cruzalegui Herrera AV1: Durante el proyecto NextPath asumí un liderazgo técnico compartido, coordinando con mis compañeros las principales decisiones de diseño del sistema. Guié al equipo en el modelado de los diagramas C4 (Contexto, Contenedores y Componentes) tomando como base nuestro EventStorming. </u>
 		  	<br><br>
 		  	<u> Joaquin Cruzalegui Herrera Tb1: Durante este avance de NextPath ejercí un liderazgo técnico y metodológico compartido: redacté el Sprint Planning y elaboré la matriz Aspect Leaders and Collaborators (LACX) para distribuir los roles del equipo, además de liderar en el código frontend la implementación modular y estructurada de los módulos de IAM y Counseling. </u>
 		  	<br>
-            <br><br><b></b><br>
+            <br><br>
+			<u>Joaquin Cruzalegui Herrera AV2: Durante este avance de NextPath, asumí la responsabilidad del desarrollo de los Bounded Contexts de Assessments y Community en el backend, siguiendo los principios de Domain-Driven Design (DDD). Además, contribuí a la organización del Sprint 3 mediante la elaboración del Sprint Planning y la matriz Aspect Leaders and Collaborators (LACX), coordinando con mis compañeros la distribución de responsabilidades y manteniendo una estructura de trabajo acorde con la arquitectura del proyecto.</u>
+			<br>
+			<br><br>
+		  <u>Joaquin Cruzalegui Herrera TB2: Durante el Sprint 4, lideré la implementación del flujo de vinculación entre estudiantes y psicólogos en el frontend y el backend de NextPath. Integré el envío y la gestión de solicitudes con la API y agregué una validación para que solo se puedan programar sesiones cuando exista una vinculación activa. Presenté los cambios en dos Pull Requests, uno por repositorio, para que mis compañeros pudieran revisarlos antes de integrarlos.</u><br>
+		<br><br>
 			<u>Tb1: Jesus Angel Yvan Miranda Cordova</u>
 			<br>
 			<p>Asumí el liderazgo del módulo de exploración y simulación de carreras en el frontend de la Web Application, responsabilizándome del explorador con filtros y porcentaje de compatibilidad, la ficha detallada con favoritos, la tabla comparativa de hasta tres carreras y el simulador de futuro profesional. Tomé las decisiones de diseño de estas vistas en coordinación con el resto del equipo para mantener la coherencia con los módulos de test, comunidad y psicólogo.</p>
-<br><br>
+		  <u>AV2: Jesus Angel Yvan Miranda Cordova</u>
+            <br>
+            <p>Lideré la implementación backend de los contextos de CareerExploration y Tasks en .NET Core bajo DDD, definiendo las estructuras de endpoints y coordinando con el equipo la coherencia de contratos de datos para los flujos de exploración de carreras, favoritos y plan vocacional.</p>
+            <br><br>
+            <u>TB2: Jesus Angel Yvan Miranda Cordova</u>
+            <br>
+            <p>Ejercí un liderazgo técnico en la integración de los módulos de exploración de carreras, favoritos y plan vocacional/tareas de la Web Application con la API REST real desplegada, articulando con el equipo el ajuste de flujos y la validación de usuario.</p>
+            <br><br>
             <b></b><br>
             <u> Fernando Sebastian Perez Bellido AV1: Realice en conjunto la landing page, diagrama de componentes y parte del capitulo 5</u><br>
 		  	<u> Fernando Sebastian Perez Bellido TB1: Asumí el liderazgo para la parte de programación de la web application logrando integrar cada uno de los avances de mis compañeros y dando solución a los errores finales antes del despliegue total.</u><br>
             <br><br>
 		  <b></b><br>
-		  <u>Tb1: Luciana Angielina Ravello Cárdenas</u>
-		  <br>
-		  <p>Asumió un liderazgo compartido al exponer de forma clara en las reuniones de coordinación el progreso visual del frontend y la Landing Page. Explicó a sus compañeros de equipo qué capturas de pantalla (screenshots) y evidencias debían priorizarse para el informe.</p>
-		  <br><br>
         </td>
         <td>
             <u>AV1: Se desarrolló hasta el capitulo 5 en conjunto con la landing page y su despliegue</u><br>
@@ -227,24 +317,44 @@ del ABET – EAC - Student Outcome 3.
             <u>AV1: Luciana Ravello Cárdenas</u><br>
             <p>Logré crear y contribuir a un buen ambiente colaborativo cumpliendo con mis metas y objetivos a tiempo, como la realización de los dos tipos de event storming, las tags y el lenguaje ubiquo. </p>
             <br><br>
+			<u>Tb1: Luciana Angielina Ravello Cárdenas</u>
+		  <br>
+		  <p>Asumió un liderazgo compartido al exponer de forma clara en las reuniones de coordinación el progreso visual del frontend y la Landing Page. Explicó a sus compañeros de equipo qué capturas de pantalla (screenshots) y evidencias debían priorizarse para el informe.</p>
+		  <br><br>
+		  <u>AV2: Luciana Angielina Ravello Cárdenas</u><br>
+<p>Planificó y ejecutó las tareas asignadas del Sprint 3 (T3.11 y T3.12) dentro de las estimaciones, coordinando con los integrantes del equipo en GitHub y documentando avances de forma clara para cumplir los objetivos del sprint.</p>
+<br><br>
+<b></b><br>
+<u>TB2: Luciana Angielina Ravello Cárdenas</u><br>
+<p>Organizó y ejecutó las pruebas End-to-End y el seguimiento de correcciones del Sprint 4 (T4.7) junto con el equipo, asegurando el cumplimiento de las metas de estabilidad y entrega final.</p>
             <b></b><br>
             <u>Joaquin Cruzalegui AV1: Promoví un ambiente de trabajo abierto durante la planificación del Sprint 1, escuchando las propuestas de todos para estimar los Story Points y repartir las tareas de forma justa en la matriz LACX. Participé directamente en organizar las tareas del Sprint Backlog para construir la Landing Page y documentar la arquitectura, fijando metas y fechas claras de entrega. Gracias a la coordinación constante y al apoyo mutuo al revisar el código y los diagramas, logramos realizar grandes avances y desplegar la Landing Page</u>
 		  	<br><br>
 		  	<u> Joaquin Cruzalegui Herrera Tb1: Fomenté un entorno colaborativo y ordenado durante la planificación del nuevo sprint, estructurando el Sprint Planning y definiendo metas claras mediante la matriz LACX para repartir los módulos frontend de forma equitativa. Planifiqué y ejecuté las tareas correspondientes a la arquitectura e integración de los módulos de IAM y Counseling, coordinando con el equipo el versionado de ramas y commits en GitHub para asegurar el cumplimiento de los objetivos y la estabilidad de la plataforma web. </u>
             <br><br>
-		  <b></b><br>
+		  <u>Joaquin Cruzalegui Herrera AV2: Durante este avance de NextPath, asumí la responsabilidad del desarrollo de los Bounded Contexts de Assessments y Community en el backend, siguiendo los principios de Domain-Driven Design (DDD). Además, contribuí a la organización del Sprint 3 mediante la elaboración del Sprint Planning y la matriz Aspect Leaders and Collaborators (LACX), coordinando con mis compañeros la distribución de responsabilidades y manteniendo una estructura de trabajo acorde con la arquitectura del proyecto.</u>
+			<br><br>
+		  <u>Joaquin Cruzalegui Herrera TB2: Contribuí a la planificación del Sprint 4 redactando el Sprint Planning y actualizando la matriz Aspect Leaders and Collaborators para dejar claro quién lideró cada aspecto y quiénes colaboraron. Organicé mi trabajo en ramas separadas para el frontend y el backend. Antes de abrir los Pull Requests, comprobé que el backend compilara y que Entity Framework no detectara cambios pendientes en el modelo. Así dejé mi aporte listo para la revisión del equipo.</u><br>
+<br><br>
 <u>Tb1: Jesus Angel Yvan Miranda Cordova</u><br>
 <p>Planifiqué y ejecuté mis tareas del Sprint 2 (T3.1 y T3.2), cumpliendo las estimaciones definidas en el Sprint Backlog y las metas del sprint. Trabajé con el flujo de ramas y commits del equipo en GitHub y coordiné con mis compañeros el consumo de los recursos de carreras y favoritos de la API simulada, para integrar mi módulo sin afectar los demás.</p>
 <br><br>
-<b></b><br>
-<u>Tb1: Luciana Angielina Ravello Cárdenas </u><br>
-<p>Redactó las secciones de evidencias de desarrollo y ejecución (5.2.2.4 y 5.2.2.5). Se encargó de elaborar explicaciones detalladas y fáciles de entender para cada captura de pantalla del frontend, logrando que el lector comprenda la interacción del usuario. Además, documentó de forma clara y organizada la tabla de commits de GitHub, asegurando un registro profesional del esfuerzo del equipo sin afectar negativamente a nadie del equipo.</p>
+<u>AV2: Jesus Angel Yvan Miranda Cordova</u><br>
+<p>Planifiqué y completé mis tareas del Sprint 3 (T3.4, T3.5 y T3.6) dentro de las horas estimadas, gestionando ramas y commits en GitHub de forma ordenada y coordinando con el backend y el frontend para asegurar el funcionamiento de carreras, compatibilidad, simulador, favoritos y tareas.</p>
 <br><br>
+<u>TB2: Jesus Angel Yvan Miranda Cordova</u><br>
+<p>Planifiqué y ejecuté la integración de mis módulos en el Sprint 4 (T4.3) y participé en la validación con usuarios para cumplir los objetivos de integración real, usabilidad y cierre del sprint sin contratiempos en el trabajo grupal.</p>
+<br><br>
+<b></b><br>
+
 <b></b><br>
 
  <b></b><br>
             <u>Fernando Sebastian Perez Bellido AV1: colaboré en la realización de los diagramas de C4</u><br>
 			<u>Fernando Sebastian Perez BellidoTB1: Planifiqué y asumí el liderezgo de todo lo que viene a ser la codificación de las web application donde pude lograr una buena integración luego de los commits de mis compañeros y a asu vez dar soluciòn antes del debido despliegue a traves de ensayo y error.</u><br>
+            <br><br>
+            <u>Fernando Sebastian Perez Bellido TF:</u>
+            <p>Durante el Trabajo Final, planifiqué y ejecuté las tareas de desarrollo e integración de las funcionalidades asignadas, conectando las vistas y los stores del frontend con los endpoints del backend. También realicé ajustes y pruebas para corregir errores de comunicación, validar los flujos de generación y publicación de evaluaciones y asegurar el acceso adecuado a los recursos vocacionales. Además, trabajé en correcciones de la conexión del chat y en la gestión de archivos protegidos, incluyendo su carga y descarga.</p>
             <br><br>
         </td>
         <td>
@@ -792,6 +902,23 @@ Datos del entrevistado:
 **Resumen descriptivo:**
 La entrevista con Joaquin, un estudiante, muestra que investiga por su cuenta de forma básica ,ha dado algunos test por parte de su colegio, pero aun se siente inseguro con respecto a que carreras escoger y a su futuro. El considera que sería útil contar con una plataforma con IA, que le ayude a ampliar sus conocimientos sobre carreras que le podrían interesar.
 
+**Entrevista 3:**
+<br>
+**Entrevistador(a):** Alisee Muriel Torres Juárez
+
+Datos del entrevistado:
+* **Nombre:** Michelle
+* **Apellido:** Mendoza
+* **Edad:** 16 años
+* **Distrito:** Surco
+* **Timing:** 10:20
+<p align="center"><img alt="Entrevista-Michelle" src="images/entrevista_Michelle.png" /></p>
+<p align="center"><i>Evidencia de entrevista: Michelle </i></p>
+
+**Resumen descriptivo:**
+
+La entrevista con Michelle, una estudiante de 16 años, muestra que se siente confundida y presionada por elegir carrera este año. Para ella, los test tradicionales son aburridos y lentos, por lo que prefiere herramientas accesibles con IA que hagan el proceso más dinámico, sin dejar de lado el acompañamiento de un psicólogo para tomar una decisión segura.
+
 **Segmento 2: PSICÓLOGOS**
 <br>
 
@@ -813,7 +940,7 @@ La experta Silvia sostiene que los test vocacionales tradicionales presentan lim
 
 Frente a este escenario, Silvia propone la incorporación de la Inteligencia Artificial (IA) y los medios digitales como un soporte técnico valioso dentro de la orientación. Sin embargo, enfatiza que estas soluciones tecnológicas deben funcionar como herramientas complementarias y nunca como un reemplazo de la labor profesional del psicólogo, debiendo integrarse siempre bajo el marco del criterio, la contención y el acompañamiento clínico.
 
-**Entrevista 1:**
+**Entrevista 2:**
 **Entrevistador(a):** >Fernando Sebastián Pérez Bellido
 
 Datos del entrevistado:
@@ -831,7 +958,25 @@ El psicólogo Víctor Paz señala que los test vocacionales convencionales prese
 
 Ante este panorama, considera que una aplicación interactiva y las herramientas digitales son apoyos bienvenidos tanto para el estudiante como para el profesional. No obstante, subraya que estas plataformas deben funcionar como un complemento y no como un reemplazo, siendo indispensable la asesoría personalizada del psicólogo para contrastar las respuestas cuantitativas con el testimonio y el sentir genuino de la persona.
 
+**Entrevista 3:**
+<br>
+**Entrevistador(a):** Alisee Muriel Torres Juárez
+
+Datos del entrevistado:
+* **Nombre:** Fabián
+* **Apellido:** García
+* **Edad:** 26 años
+* **Distrito:** Surco
+* **Timing:** 31:20
+<p align="center"><img alt="Entrevista-Fabian" src="images/entrevista_Fabian.png" /></p>
+<p align="center"><i>Evidencia de entrevista: Fabian </i></p>
+
+**Resumen descriptivo:**
+
+El psicólogo Fabián García sostiene que los test vocacionales tradicionales sufren de obsolescencia operativa: al ser estáticos, extenuantes y lentos de procesar, generan aburrimiento y frustración en los estudiantes, lo que puede distorsionar los diagnósticos. Ante esto, García plantea que la integración de inteligencia artificial no reemplaza la empatía ni la contención humana del profesional, sino que optimiza drásticamente los tiempos de evaluación. De este modo, la tecnología sirve como un catalizador para cruzar de manera precisa los rasgos del estudiante (intereses, habilidades y personalidad) con la realidad del mercado laboral actual, reduciendo el desajuste de expectativas y la deserción académica.
+
 **Enlace del video:** [Ver grabación aquí](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202411261_upc_edu_pe/IQC7ixQ3sUbPSo3fHhyXFmKiAdRbTO0KwG08G-QHDK8I3oY?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=KupKxd)
+
 ### 2.2.3. Análisis de entrevistas
 ### Análisis General de Entrevistas a Estudiantes
 Los estudiantes presentan un panorama de desorientación e inseguridad marcado por la falta de un acompañamiento vocacional efectivo, pues consideran que la orientación brindada por sus colegios y los test convencionales son deficientes, ambiguos o insuficientes para tomar una decisión clara. Esta carencia los expone a una sobrecarga de información confusa y poco confiable en internet, lo que genera estados emocionales de ansiedad y presión frente a su futuro profesional. Ante esta problemática, surge la necesidad de contar con herramientas tecnológicas avanzadas, como NetPath, que entregue respuestas sobre carreras concretas y faciliten un proceso de exploración más estructurado, accesible y adaptado a sus intereses reales. 
@@ -3641,7 +3786,7 @@ Esta sección incluye secciones internas donde se presenta y explica la propuest
  
 
 ## 4.5. Web Applications Prototyping
-Se realizo en figma el siguiente prototipo:[enlace a el prototipo](https://www.figma.com/proto/94GGZMAWgMbWul2n6ebtfV/aplicaciones-web?node-id=32-2585&t=3DqncPLoa0s4RjPg-1&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=32%3A2585)
+Se realizo en figma el siguiente prototipo:[enlace a el prototipo]()
 ## 4.6. Domain-Driven Software Architecture
 
 ### 4.6.1. Design-Level Event Storming
@@ -5335,8 +5480,8 @@ Entre las principales actividades planificadas se incluyen:
 | **Sprint 2 Review Summary** | Durante el Sprint 2 se desarrolló la primera versión del frontend de NextPath, incorporando las interfaces de autenticación, evaluaciones vocacionales, exploración de carreras, seguimiento del estudiante y acompañamiento psicológico. También se utilizó una API REST simulada mediante json-server para representar las operaciones y los datos necesarios. Con estos avances, el equipo cuenta con una base sobre la cual continuar el desarrollo de los servicios reales del backend. |
 | **Sprint 2 Retrospective Summary** | El Sprint 2 permitió avanzar en la implementación de las interfaces de la plataforma y en la coordinación del trabajo mediante GitHub. Sin embargo, se identificaron oportunidades de mejora relacionadas con la revisión de Pull Requests, la organización de ramas y la integración de cambios. Para el Sprint 3, se priorizará una distribución clara de responsabilidades, el desarrollo independiente de los Bounded Contexts y la revisión de los componentes antes de integrarlos al proyecto principal. |
 | **Sprint 3 Goal** | Desarrollar una primera versión funcional del backend de NextPath mediante una API RESTful organizada con Domain-Driven Design (DDD). El objetivo será implementar los componentes de dominio, aplicación, infraestructura e interfaces correspondientes a los nueve Bounded Contexts definidos, permitiendo gestionar las operaciones principales del sistema y preparando su posterior integración con el frontend. |
-| **Sprint 3 Velocity** | Por definir según el Sprint Backlog 3. |
-| **Sum of Story Points** | Por definir según las historias técnicas seleccionadas. |
+| **Sprint 3 Velocity** | 33 |
+| **Sum of Story Points** | 33 |
 
 
 ### 5.2.3.2. Aspect Leaders and Collaborators
@@ -5353,7 +5498,7 @@ Esta distribución permitirá que los integrantes trabajen de manera independien
 | Cruzalegui, Joaquin | JoaquinCruzalegui | C | C | C | C | C | C | **L** | **L** | C |
 | Ravello, Luciana | Lucyrcar-ID | C | C | C | C | C | C | C | C | **L** |
 
-**L = Leader | C = Collaborator**
+> **L = Leader | C = Collaborator**
 
 #### 5.2.3.3. Sprint Backlog 3
 
@@ -5878,6 +6023,417 @@ Las principales actividades de despliegue realizadas durante este Sprint incluye
 *  Interfaz de **Scalar UI** desplegada en producción sobre el dominio de Azure, evidenciando la disponibilidad de los endpoints de IAM, Assessments, Career Exploration, Counseling, Monitoring, Community y Resources.
   ![Swagger UI en Azure](images/api-evidencia.png)
 
+### 5.2.4. Sprint 4
+
+### 5.2.4.1. Sprint Planning 4
+El Sprint Planning 4 tiene como objetivo conectar la aplicación web de NextPath con la API REST real, documentar los servicios mediante Scalar UI, mejorar la usabilidad de la plataforma y validar su funcionamiento integral antes del despliegue final.
+
+Durante este sprint, el equipo trabajará en la integración de los bounded contexts del backend con las vistas correspondientes del frontend. También se revisarán la autenticación, la gestión de errores, la documentación de los endpoints y los flujos principales para estudiantes y psicólogos.
+
+Entre las principales actividades planificadas se incluyen:
+- Conectar la autenticación y la biblioteca de recursos del frontend con los endpoints reales de IAM y Resources.
+- Integrar los flujos de evaluaciones vocacionales, resultados y comunidad con la API REST.
+- Conectar la exploración de carreras, favoritos y tareas con los endpoints de Career Exploration y Tasks.
+- Integrar las sesiones de orientación y el monitoreo de estudiantes con la API.
+- Configurar Scalar UI para documentar los endpoints, DTO, códigos de estado y autenticación Bearer JWT.
+- Realizar una evaluación heurística de la aplicación y corregir los hallazgos de usabilidad.
+- Ejecutar pruebas integrales, corregir errores y verificar el despliegue final.
+
+| Campo | Detalle |
+|---|---|
+| **Sprint #** | Sprint 4 |
+| **Sprint Planning Background** | Después de implementar la primera versión del backend durante el Sprint 3, el equipo conectará la aplicación web con los servicios REST reales. El trabajo también incluirá la documentación interactiva de la API, la evaluación de usabilidad y la validación de los flujos principales antes del despliegue final. |
+| **Date** | November 22, 2026 |
+| **Time** | 6:00 PM |
+| **Location** | Virtual meeting via Google Meet. |
+| **Prepared By** | Equipo NextPath. |
+| **Attendees (to planning meeting)** | Cruzalegui, Joaquin; Ravello, Luciana; Miranda, Jesús; Torres, Alisee; Pérez, Sebastián. |
+| **Sprint 3 Review Summary** | Durante el Sprint 3 se desarrolló la primera versión del backend de NextPath mediante una API RESTful organizada en bounded contexts. Se implementaron servicios para autenticación, evaluaciones vocacionales, exploración de carreras, sesiones de orientación, comunidad y monitoreo. |
+| **Sprint 3 Retrospective Summary** | El Sprint 3 permitió establecer una base funcional para conectar el frontend con servicios reales. Para el Sprint 4, el equipo priorizará la integración entre los repositorios, la revisión de permisos y reglas de negocio, y la validación de los cambios mediante Pull Requests y pruebas integrales. |
+| **Sprint 4 Goal** | Conectar la aplicación web de NextPath con la API REST real, documentar los servicios mediante Scalar UI, realizar una evaluación heurística con mejoras de usabilidad y ejecutar pruebas integrales para el cierre del proyecto. |
+| **Sprint 4 Velocity** | 22 |
+| **Sum of Story Points** | 22  |
+
+#### 5.2.4.2. Aspect Leaders and Collaborators
+A continuación, se presenta la matriz LACX (Leadership-and-Collaboration Matrix), utilizada para organizar las responsabilidades del equipo durante el Sprint 4. La matriz destaca el liderazgo de las funcionalidades de vinculación entre estudiantes y psicólogos, y de generación de borradores de pruebas vocacionales mediante Gemini.
+
+| Team Member | GitHub Username | IAM / Vinculación | Counseling | Assessments / Gemini AI | Frontend Linking |
+|---|---|:---:|:---:|:---:|:---:|
+| Cruzalegui, Joaquin | JoaquinCruzalegui | **L** | **L** | C | **L** |
+| Pérez, Sebastián | FernBellido22 | C | C | **L** | **L** |
+| Miranda, Jesús | Jesus-Miranda-678 | C | C | C | C |
+| Torres, Alisee | ILisee1 | C | C | C | C |
+| Ravello, Luciana | Lucyrcar-ID | C | C | C | C |
+
+> **L = Leader | C = Collaborator**
+
+#### 5.2.4.3. Sprint Backlog 4
+**Objetivo del Sprint:** Conectar la aplicación web de NextPath al API REST real, documentar los servicios RESTful mediante Scalar UI, realizar la evaluación heurística aplicando mejoras de usabilidad y ejecutar pruebas integrales y despliegue final de cierre.
+
+**Sprint Goal:** *"La aplicación web de NextPath opera de forma integral contra la API REST real con autenticación y manejo de errores consistentes, cuenta con documentación interactiva actualizada en Scalar UI, ha sido evaluada y refinada bajo criterios heurísticos de usabilidad y supera las pruebas de extremo a extremo para el cierre del proyecto."*
+
+**Métricas y Configuración del Sprint 4:**
+* **Story Points comprometidos:** 22 SP
+* **Duración:** 2 semanas
+* **Stack Tecnológico:** Vue.js, C# / .NET Core, Entity Framework Core, Scalar UI, Azure App Service
+
+>Evidencia del Board:
+<div align="center">
+  <img src="images/sprintbacklog4.png" alt="sprint"><br><br>
+</div>
+
+**Evidencia del Board:** 
+
+URL público del Board de Trello:
+https://trello.com/invite/b/6af4000b58f4ebe6ea0a7dec/ATTIdc2403d2f47ede80c8541a0c67dcaa489119E05A/nextpath
+
+
+| Sprint # | User Story ID | User Story Título | SP | Task ID | Task Título | Descripción | Estimación | Asignado a | Status |
+| :---: | :---: | :--- | :---: | :---: | :--- | :--- | :---: | :--- | :---: |
+| **Sprint 4** | TS 01, TS 07 | Conectar autenticación y recursos a la API real | 3 | **T4.1** | Integración Web App con IAM y Resources REST API | Reemplazar servicios mock en el frontend para autenticación, gestión de sesión JWT y biblioteca de recursos conectándolos a los endpoints reales del backend y manejando estados de carga y error. | 6h | Pérez, Sebastián (`FernBellido22`) | Done |
+| **Sprint 4** | TS 02, TS 03, TS 04, TS 13 | Conectar evaluaciones vocacionales y comunidad a la API real | 5 | **T4.2** | Integración Web App con Assessments y Community REST API | Conectar los flujos de tests vocacionales, resultados y foros/hilos de comunidad del frontend a los controladores REST reales, validando persistencia y respuestas HTTP. | 7h | Cruzalegui, Joaquin (`JoaquinCruzalegui`) | Done |
+| **Sprint 4** | TS 09, TS 10, TS 11, TS 12 | Conectar exploración de carreras, favoritos y tareas a la API real | 5 | **T4.3** | Integración Web App con CareerExploration y Tasks REST API | Integrar vistas de búsqueda, compatibilidad, simulación, favoritos y plan vocacional/tareas con los endpoints reales del backend, verificando filtros, estados y sincronización de datos. | 7h | Miranda, Jesús (`Jesus-Miranda-678`) | Done |
+| **Sprint 4** | TS 05, TS 06, TS 08 | Conectar sesiones de orientación y monitoreo a la API real | 4 | **T4.4** | Integración Web App con Counseling y Monitoring REST API | Conectar el agendamiento de sesiones de orientación, expedientes de estudiantes y registros de seguimiento clínico con los endpoints reales del backend. | 6h | Torres, Alisee (`ILisee1`) | Done |
+| **Sprint 4** | — | Documentar RESTful API con Scalar UI | 2 | **T4.5** | Configuración y Documentación Interactiva con Scalar UI | Configurar e integrar **Scalar UI** en el proyecto .NET Core, documentando controladores, esquemas DTO, códigos de estado HTTP y autenticación Bearer JWT para todos los endpoints. | 5h | Pérez, Sebastián (`FernBellido22`) | Done |
+| **Sprint 4** | — | Evaluar la aplicación web según heurísticas de usabilidad | 3 | **T4.6** | Evaluación Heurística y Corrección de Hallazgos UX | Realizar la evaluación heurística (p. ej., heurísticas de Nielsen) sobre la aplicación web integrada, documentar hallazgos por severidad y aplicar mejoras en navegación, feedback visual y mensajes de error. | 6h | 	Miranda, Jesús (`Jesus-Miranda-678`) | Donew |
+| **Sprint 4** | — | Validar calidad integral y publicar versión final | 2 | **T4.7** | Pruebas End-to-End, Corrección de Bugs y Despliegue Final | Ejecutar pruebas integrales de extremo a extremo (estudiante y psicólogo) contra el entorno real, corregir defectos detectados y verificar el despliegue final de frontend y backend. | 5h | Ravello, Luciana (`Lucyrcar-ID`) | Done |
+
+#### 5.2.4.4. Development Evidence for Sprint Review
+Durante el Sprint 4, el equipo trabajó colaborativamente en el repositorio NextPath-Platform-Api y en el repositorio NextPath-WebPage, aplicando GitFlow y utilizando la convención de Conventional Commits para registrar y organizar los cambios realizados durante las correciones a la web application o agregado de funcionalidades.
+
+A continuación, se muestra en detalle los commits realizados por cada miembro del equipo y organizados en una tabla.
+
+
+<table>
+  <thead>
+    <tr>
+      <th width="20%">Repository</th>
+      <th width="10%">Branch</th>
+      <th width="10%">Commit Id</th>
+      <th width="30%">Commit Message</th>
+      <th width="15%">Commit Message Body</th>
+      <th width="15%">Commited on (Date)</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>NextPath - Platform - Api</td>
+      <td>main</td>
+      <td>57f7742</td>
+      <td>fix: api from GEMINI</td>
+      <td>-</td>
+      <td>29/11/2026</td>
+    </tr>
+    <tr>
+      <td>NextPath - Platform - Api</td>
+      <td>main</td>
+      <td>6183a8d</td>
+      <td>fix: shorten test assignment constraint names and make migration resumable</td>
+      <td>-</td>
+      <td>29/11/2026</td>
+    </tr>
+    <tr>
+      <td>NextPath - Platform - Api</td>
+      <td>main</td>
+      <td>464ee11</td>
+      <td>fix: fix deployment workflow for NextPath API</td>
+      <td>-</td>
+      <td>29/11/2026</td>
+    </tr>
+    <tr>
+      <td>NextPath - Platform - Api</td>
+      <td>main</td>
+      <td>8376466</td>
+      <td>feat: implement student-psychologist linking</td>
+      <td>-</td>
+      <td>29/11/2026</td>
+    </tr>
+    <tr>
+      <td>NextPath - Platform - Api</td>
+      <td>main</td>
+      <td>cb2d613</td>
+      <td>feat: add Gemini question generation for vocational assessments</td>
+      <td>-</td>
+      <td>29/11/2026</td>
+    </tr>
+    <tr>
+      <td>NextPath - Platform - Api</td>
+      <td>main</td>
+      <td>8155b08</td>
+      <td>feat : add migrations</td>
+      <td>-</td>
+      <td>27/11/2026</td>
+    </tr>
+    <tr>
+      <td>NextPath - Platform - Api</td>
+      <td>main</td>
+      <td>a362ee9</td>
+      <td>feat add: migration</td>
+      <td>-</td>
+      <td>27/11/2026</td>
+    </tr>
+    <tr>
+      <td>NextPath - Platform - Api</td>
+      <td>main</td>
+      <td>026a1bf</td>
+      <td>feat: add migration congif</td>
+      <td>-</td>
+      <td>27/11/2026</td>
+    </tr>
+    <tr>
+      <td>NextPath - WebPage</td>
+      <td>main</td>
+      <td>132fb85</td>
+      <td>feat: fix chats connection</td>
+      <td>-</td>
+      <td>29/11/2026</td>
+    </tr>
+    <tr>
+      <td>NextPath - WebPage</td>
+      <td>main</td>
+      <td>55b9aeb</td>
+      <td>feat: fix connection with backend v1.0.2</td>
+      <td>-</td>
+      <td>29/11/2026</td>
+    </tr>
+    <tr>
+      <td>NextPath - WebPage</td>
+      <td>main</td>
+      <td>dea3c2b</td>
+      <td>feat: fix connection with backend v1.0.1</td>
+      <td>-</td>
+      <td>29/11/2026</td>
+    </tr>
+    <tr>
+      <td>NextPath - WebPage</td>
+      <td>main</td>
+      <td>fb56817</td>
+      <td>feat: fix connection with backedn v1.0.0</td>
+      <td>-</td>
+      <td>29/11/2026</td>
+    </tr>
+    <tr>
+      <td>NextPath - WebPage</td>
+      <td>main</td>
+      <td>02e31d1</td>
+      <td>Comment out VITE_PLATFORM_API_URL in .env.development</td>
+      <td>-</td>
+      <td>29/11/2026</td>
+    </tr>
+    <tr>
+      <td>NextPath - WebPage</td>
+      <td>main</td>
+      <td>733d840</td>
+      <td>feat: implement student-psychologist linking</td>
+      <td>-</td>
+      <td>29/11/2026</td>
+    </tr>
+    <tr>
+      <td>NextPath - WebPage</td>
+      <td>main</td>
+      <td>af44265</td>
+      <td>feat: load vocational test questions from assessment versions</td>
+      <td>-</td>
+      <td>29/11/2026</td>
+    </tr>
+    <tr>
+      <td>NextPath - WebPage</td>
+      <td>main</td>
+      <td>8bc883c</td>
+      <td>chore: configure NextPath Azure API URL</td>
+      <td>-</td>
+      <td>28/11/2026</td>
+    </tr>
+  </tbody>
+</table>
+
+<br>
+
+<br>
+
+
+#### 5.2.4.5. Execution Evidence for Sprint Review
+
+En esta sección se explican y presentan los avances de implementación correspondientes al Sprint 4, cuyo alcance principal fue conectar la aplicación web de NextPath al API REST real, documentar los servicios RESTful mediante Scalar UI, realizar la evaluación heurística aplicando mejoras de usabilidad y ejecutar pruebas integrales y despliegue final de cierre.
+
+A continuación, se presentan las evidencias de ejecución de las acciones implementadas durante el Sprint 4.
+
+<br>
+
+
+**Conexión de la aplicación web de Next Path con la RESTful API:**
+
+**Sección: Alumnos**
+
+<p align="center"><img alt="Entrevista-Joaquin1.2" src="images/evidencia-iam.png" /></p>
+<p align="center"><i>Evidencia: IAM implementado y con su respectivo enlace de Frontend a Backend </i></p>
+
+Se evidencia una correcta conexión del Frontend al Backend para el bounded context de IAM, ya que permitió al usuario iniciar sesión con sus credenciales y se muestra el mensaje de red de "200 OK".
+
+<br>
+
+<p align="center"><img alt="Entrevista-Joaquin1.2" src="images/evidencia-get-vocational-tests.png" /></p>
+<p align="center"><i>Evidencia: Visualización de los tests vocacionales para el alumno </i></p>
+
+Se evidencia una correcta conexión del Frontend al Backend, ya que permitió al usuario estudiante visualizar los tests vocacionales disponibles y se muestra el mensaje de red de "200 OK".
+
+<br>
+
+<p align="center"><img alt="Entrevista-Joaquin1.2" src="images/evidencia-iniciar-test.png" /></p>
+<p align="center"><i>Evidencia: Capacidad de poder iniciar un test vocacional de parte del alumno </i></p>
+
+<br>
+
+<p align="center"><img alt="Entrevista-Joaquin1.2" src="images/evidencia-get-carreras.png" /></p>
+<p align="center"><i>Evidencia: Visualización de todas las carreras disponibles </i></p>
+
+<br>
+
+<p align="center"><img alt="Entrevista-Joaquin1.2" src="images/evidencia-get-psicologos.png" /></p>
+<p align="center"><i>Evidencia: Visualización de todos los psicólogos disponibles en la plataforma </i></p>
+
+<br>
+
+<p align="center"><img alt="Entrevista-Joaquin1.2" src="images/evidencia-get-mensajes.png" /></p>
+<p align="center"><i>Evidencia: Visualización de los mensajes existentes (de ser posible) </i></p>
+
+<br>
+
+<p align="center"><img alt="Entrevista-Joaquin1.2" src="images/evidencia-post-mensaje.png" /></p>
+<p align="center"><i>Evidencia: Capacidad de poder enviar un mensaje a un usuario psicólogo correctamente </i></p>
+
+<br>
+
+<br>
+
+
+**Sección: Psicólogos**
+<p align="center"><img alt="Entrevista-Joaquin1.2" src="images/evidencia-psicologo-solicitudes-recibidas.png" /></p>
+<p align="center"><i>Evidencia: Visualización de todas las solicitudes recibidas de parte de un usuario alumno hacia un usuario psicólogo </i></p>
+
+<br>
+
+<p align="center"><img alt="Entrevista-Joaquin1.2" src="images/evidencia-psicologo-get-recursosvocacionales.png" /></p>
+<p align="center"><i>Evidencia: Visualización de todos los recursos vocacionales (de existir estos mismos) del usuario psicológo </i></p>
+
+<br>
+
+
+<p align="center"><img alt="Entrevista-Joaquin1.2" src="images/evidencia-psicologo-generar-tests-con-ia.png" /></p>
+<p align="center"><i>Evidencia: Creación de un test vocacional con ayuda de la Inteligencia Artifical integrada en la aplicación </i></p>
+
+<br>
+
+
+<p align="center"><img alt="Entrevista-Joaquin1.2" src="images/evidencia-psicologo-publicar-test-hechoconia.png" /></p>
+<p align="center"><i>Evidencia: Correcta publicación de un test vocacional con ayuda de la Inteligencia Artifical integrada en la aplicación </i></p>
+
+<br>
+
+
+<br>
+
+
+
+
+
+#### 5.2.4.6. Services Documentation Evidence for Sprint Review
+Durante el Sprint 4, se consolidó y verificó la documentación **OpenAPI** expuesta en el entorno desplegado en Microsoft Azure y visualizada mediante **Scalar UI**. Esta documentación reúne las rutas en *kebab-case*, los parámetros de consulta/ruta/cuerpo, los esquemas de recursos y los códigos de respuesta HTTP (`200`, `201`, `204`, `400`, `403`, `404`, `409` y `ProblemDetails`) correspondientes a los servicios publicados.
+
+##### Repositorio, Documentación y Commits de Sprint 4
+
+* **Repositorio de Web Services (Backend):** https://github.com/VocaFyTeam/NextPath-Platfomr-Api.git
+* **URL Base de la API Desplegada:** https://vocafy-nextpath-api-b6c8drehfra7apgk.brazilsouth-01.azurewebsites.net/
+* **URL de Documentación Interactiva (Scalar UI):** https://vocafy-nextpath-api-b6c8drehfra7apgk.brazilsouth-01.azurewebsites.net/scalar/v1
+* **URL de Especificación OpenAPI (JSON):** https://vocafy-nextpath-api-b6c8drehfra7apgk.brazilsouth-01.azurewebsites.net/openapi/v1.json
+
+##### Relación de Endpoints Documentados en OpenAPI / Scalar UI
+
+| **Endpoint / Recurso** | **Acciones (Verbo HTTP & Sintaxis)** | **Parámetros** | **Ejemplo y Explicación del Response** |
+| :--- | :--- | :--- | :--- |
+| **Vocational resources** (`/api/v1/resources`) | `GET /api/v1/resources`<br>`POST /api/v1/resources` | **Query (`GET`):** `psychologistId` (uuid, opc.), `category` (string, opc., ej. *Guía*, *Lectura recomendada*)<br>**Body (`POST`, req.):** `SaveVocationalResourceResource` | **200 OK (`GET`):** `[{ "id": "3fa85f64-5717-4562-b3fc-2c963f66afa6", "title": "Guía Vocacional", "category": "Guía" }]` — Lista los recursos ordenados del más reciente al más antiguo.<br>**201 Created (`POST`):** `{ "id": "...", "title": "...", "category": "Guía" }` — Registra el recurso asignado al psicólogo autenticado (o devuelve `403`/`409` en `ProblemDetails`). |
+| **Vocational resources** (`/api/v1/resources/{resourceId}`) | `GET /api/v1/resources/{resourceId}`<br>`PUT /api/v1/resources/{resourceId}`<br>`DELETE /api/v1/resources/{resourceId}` | **Path (req.):** `resourceId` (uuid)<br>**Body (`PUT`, req.):** `SaveVocationalResourceResource` | **200 OK (`GET`/`PUT`):** `{ "id": "...", "title": "Guía actualizada", "category": "Guía" }` — Obtiene o actualiza el recurso indicado.<br>**204 No Content (`DELETE`):** *(sin cuerpo)* — Elimina el recurso; responde `403` o `404` (`ProblemDetails`) si no procede. |
+| **Vocational resources — File** (`/api/v1/resources/{resourceId}/file`) | `GET /api/v1/resources/{resourceId}/file` | **Path (req.):** `resourceId` (uuid) | **200 OK:** Archivo binario (`application/octet-stream`) o JSON asociado — Descarga el archivo del recurso para el psicólogo propietario y sus estudiantes vinculados (`404` si no existe). |
+| **Tasks** (`/api/v1/tasks`) | `GET /api/v1/tasks`<br>`POST /api/v1/tasks` | **Query (`GET`):** `studentId` (uuid, opc.)<br>**Body (`POST`, req.):** `CreateStudentTaskResource` | **200 OK (`GET`):** `[{ "id": 1, "title": "Revisar plan vocacional", "status": "Pending" }]` — Devuelve las tareas del estudiante.<br>**201 Created (`POST`):** `{ "id": 2, "title": "Investigar carrera", "status": "Pending" }` — Crea una nueva tarea (`400` en `ProblemDetails` si es inválida). |
+| **Tasks — Progress** (`/api/v1/tasks/progress`) | `GET /api/v1/tasks/progress` | **Query (`GET`):** `studentId` (uuid, opc.) | **200 OK:** `{ "completedTasks": 3, "totalTasks": 5, "completionPercentage": 60 }` — Retorna el resumen de progreso vocacional (`VocationalProgressResource`). |
+| **Tasks — By ID** (`/api/v1/tasks/{taskId}`) | `GET /api/v1/tasks/{taskId}`<br>`PUT /api/v1/tasks/{taskId}`<br>`PATCH /api/v1/tasks/{taskId}` | **Path (req.):** `taskId` (int32)<br>**Body (`PUT`, req.):** `UpdateStudentTaskResource`<br>**Body (`PATCH`, req.):** `ChangeStudentTaskStatusResource` | **200 OK:** `{ "id": 1, "title": "Investigar carrera", "status": "Completed" }` — Consulta, edita o cambia el estado de la tarea (`400` o `404` en `ProblemDetails`). |
+| **Reports — Group comparison reports** (`/api/v1/group-comparison-reports`) | `GET /api/v1/group-comparison-reports`<br>`POST /api/v1/group-comparison-reports` | **Body (`POST`, req.):** `GenerateGroupComparisonReportResource` | **200 OK (`GET`):** `[{ "id": 1, "title": "Comparativa Grupo A vs B" }]` — Lista los reportes del psicólogo autenticado.<br>**201 Created (`POST`):** `{ "id": 2, "conclusions": "..." }` — Genera y devuelve el reporte comparativo entre grupos (`400`/`403`/`404` en `ProblemDetails`). |
+| **Reports — Group comparison report by ID** (`/api/v1/group-comparison-reports/{id}`) | `GET /api/v1/group-comparison-reports/{id}` | **Path (req.):** `id` (int32) | **200 OK:** `{ "id": 1, "title": "Comparativa Grupo A vs B", "conclusions": "..." }` — Obtiene el detalle del reporte por ID (`403`/`404` en `ProblemDetails`). |
+| **Student Monitoring — Student groups** (`/api/v1/student-groups`) | `GET /api/v1/student-groups`<br>`POST /api/v1/student-groups` | **Query (`GET`):** `psychologistId` (uuid, opc.)<br>**Body (`POST`, req.):** `CreateStudentGroupResource` | **200 OK (`GET`):** `[{ "id": 1, "name": "Grupo A" }]` — Lista los grupos del psicólogo autenticado.<br>**201 Created (`POST`):** `{ "id": 2, "name": "Grupo B" }` — Crea un nuevo grupo de estudiantes (`400`/`403`/`409` en `ProblemDetails`). |
+| **Student Monitoring — Student group by ID** (`/api/v1/student-groups/{id}`) | `GET /api/v1/student-groups/{id}` | **Path (req.):** `id` (int32) | **200 OK:** `{ "id": 1, "name": "Grupo A" }` — Devuelve la información del grupo consultado (`403`/`404` en `ProblemDetails`). |
+| **Student Monitoring — Professional observations** (`/api/v1/student-profiles/{profileId}/observations`) | `GET /api/v1/student-profiles/{profileId}/observations`<br>`POST /api/v1/student-profiles/{profileId}/observations` | **Path (req.):** `profileId` (int32)<br>**Body (`POST`, req.):** `CreateProfessionalObservationResource` | **200 OK (`GET`):** `[{ "id": 1, "note": "Seguimiento inicial", "createdAt": "2026-11-29T10:00:00Z" }]` — Lista las observaciones del más reciente al más antiguo.<br>**201 Created (`POST`):** `{ "id": 2, "note": "Avance sostenido" }` — Registra una observación permanente del psicólogo asignado (`400`/`403`/`404`). |
+| **Student Monitoring — Student profiles** (`/api/v1/student-profiles`) | `GET /api/v1/student-profiles`<br>`POST /api/v1/student-profiles` | **Query (`GET`):** `psychologistId` (uuid, opc.), `groupId` (int32/string, opc.), `studentId` (uuid, opc.)<br>**Body (`POST`, req.):** `CreateStudentProfileResource` | **200 OK (`GET`):** `[{ "id": 1, "groupId": 1, "flags": [] }]` — Lista los perfiles de estudiantes filtrados por grupo o alumno.<br>**201 Created (`POST`):** `{ "id": 2, "studentId": "..." }` — Abre y asigna el perfil histórico del estudiante (`400`/`403`/`404`/`409`). |
+
+
+##### Evidencias de Interacción con Datos de Muestra en Scalar UI
+
+* **Figura 5.X:** Vista general de **Scalar UI** sobre `vocafy-nextpath-api-b6c8drehfra7apgk.brazilsouth-01.azurewebsites.net/scalar/v1` mostrando los recursos documentados (`Vocational resources`, `Tasks`, `Reports - Group comparison reports`, `Student Monitoring`).
+![Azure App Service Dashboard](images/scalar.png)
+
+
+* **Figura 5.X:** Ejecución interactiva en **Scalar UI** enviando parámetros o cuerpos JSON de muestra y verificando el código de estado y la respuesta del servidor.
+ ![Prueba Interactiva en Scalar UI](images/test200ok.png)
+#### 5.2.4.7. Software Deployment Evidence for Sprint Review
+
+Durante el Sprint 4, las actividades de despliegue se enfocaron en consolidar la versión final en producción de **NextPath**, asegurando que los **RESTful Web Services** en Azure cuenten con la documentación interactiva de **Scalar UI** habilitada y que la **Frontend Web Application** esté publicada apuntando de forma estable a la API REST real (reemplazando por completo la API simulada del Sprint 2).
+
+Las principales acciones de despliegue realizadas en este sprint comprenden:
+
+* **Actualización y Verificación del Backend en Azure App Service:** Se desplegaron los ajustes finales del servicio .NET Core en Azure, verificando variables de entorno, CORS, autenticación JWT y disponibilidad de todos los endpoints RESTful.
+* **Publicación y Validación de Scalar UI:** Se habilitó y comprobó el acceso público a la interfaz interactiva de **Scalar UI** sobre el servicio desplegado para consultar y probar los contratos de la API.
+* **Despliegue de la Web Application Integrada:** Se actualizó la configuración de entorno de producción de la aplicación web para consumir la URL base de la API real en Azure y se publicó la nueva versión en su hosting correspondiente .
+* **Pruebas de Humo y Conexión en Producción:** Se validaron los flujos clave de autenticación, navegación por rol (`Student` y `Psychologist`) y consumo de datos reales tras el despliegue final.
+
+##### Tabla de Evidencia de Despliegue — Sprint 4
+
+| Componente / Evidencia | Dato real / Configuración |
+| :--- | :--- |
+| **Backend Repository** | https://github.com/VocaFyTeam/NextPath-Platfomr-Api.git |
+| **Backend Cloud & Service** | Microsoft Azure — Azure App Service (.NET Core) |
+| **Scalar UI Documentation URL** | https://vocafy-nextpath-api-b6c8drehfra7apgk.brazilsouth-01.azurewebsites.net/scalar/v1 |
+| **Frontend Repository** | https://github.com/VocaFyTeam/NextPath-WebPage.git |
+| **Frontend Hosting & URL** | https://vocafyteam.github.io/NextPath-WebPage/ |
+| **Landing Page URL** | https://vocafyteam.github.io/NextPath-LandingPage/ |
+| **Deployment Branch** | `main` |
+| **Deployment Date** | `2026-11-27`  |
+
+##### Evidencias Visuales de Despliegue
+
+
+*  Estado *Running* y configuración actualizada en **Azure App Service** para la versión final del backend.
+ ![Azure App Service Dashboard](images/azure_3.png)
+
+*  Interfaz de **Scalar UI** cargada desde el dominio público de producción mostrando los controladores y esquemas documentados.
+   ![Azure App Service Dashboard](images/scalar.png)
+
+*  Configuración de entorno de producción de la **Web Application** apuntando a la API REST real y vista de la aplicación desplegada operando con datos reales.
+ 
+
+### 5.2.4.8. Team Collaboration Insights during Sprint 4
+
+#### Dinámica de trabajo
+
+Durante el Sprint 4, el equipo **VocaFyTeam** mantuvo la metodología **GitFlow** y la política de colaboración refinada en los sprints anteriores, administrando la incorporación de código a través de *Pull Requests* hacia la rama `develop` y su posterior consolidación en `main`. Se utilizaron convenciones de **Conventional Commits** (`feat:`, `fix:`, `chore:`) para garantizar la trazabilidad de los cambios tanto en la API en C# (`NextPath-Platfomr-Api`) como en la aplicación web en Vue (`NextPath-WebPage`). La coordinación de tareas y el seguimiento del backlog de **22 Story Points** se realizaron activamente a través del tablero de Trello.
+
+El objetivo central de la colaboración durante este sprint fue conectar la interfaz frontend con la API REST real desplegada en Microsoft Azure, implementar la generación asistida por IA (Gemini) para evaluaciones vocacionales, documentar los servicios en Scalar UI, y ejecutar la evaluación heurística UX y las pruebas integrales de extremo a extremo previa al despliegue de cierre.
+
+#### Aporte por integrante (Sprint 4)
+
+| Integrante | GitHub | Aporte principal en el Sprint 4 | Commits destacados (Backend / Frontend) | Pull Requests e Integración |
+| :--- | :--- | :--- | :--- | :--- |
+| **Cruzalegui Herrera, Joaquin** | `JoaquinCruzalegui` | Liderazgo en el bounded context de IAM y la funcionalidad de vinculación estudiante-psicólogo, así como la integración web de Assessments y Comunidad. | `feat: implement student-psychologist linking` (commit `8376466` en API y `733d840` en WebPage). | Creación y merge de PR #16 en API y PR #9 en WebPage. Liderazgo LACX en IAM/Vinculación. |
+| **Pérez Bellido, Fernando Sebastián** | `FernBellido22` | Integración de IAM y recursos con la API real, desarrollo de borradores y cuestionarios vocacionales con Gemini AI, configuración de Scalar UI, corrección de conexiones de chats y ajuste de URLs de entorno API. | Commits `57f7742` (`fix: api from GEMINI`), `6183a8d`, `37925fc`, `cb2d613`, `132fb85`, `55b9aeb`, `dea3c2b`, `fb56817`, `af44265` y `8bc883c`. | Autoría y merge de PRs #14, #16, #17 y #19 en API y PR #10 en WebPage. Liderazgo LACX en Assessments / Gemini AI. |
+| **Miranda Cordova, Jesus Angel Yvan** | `Jesus-Miranda-678` | Integración de exploración de carreras, favoritos y tareas con la API REST, automatización de migraciones de base de datos en Azure, configuración de workflows CI/CD y evaluación heurística de usabilidad UX. | Commits `8155b08` (`feat : add migrations`), `180967f`, `a362ee9`, `026a1bf`, `419e387` y `563fa34`. | Revisión y aprobación de Pull Requests #15, #17 y #19 en API y PR #9 en WebPage. |
+| **Torres Juárez, Alisee Muriel** | `lLisee1` | Conexión e integración entre la aplicación web y los controladores REST de Counseling (orientación) y Monitoring (expedientes de seguimiento y grupos de estudiantes). | Colaboración en el consumo de endpoints de agendamiento y monitoreo de estudiantes. | Rol de colaboradora (C) en la matriz LACX para IAM, Counseling y Assessments. |
+| **Ravello Cárdenas, Luciana Angelina** | `Lucyrcar-ID` | Ejecución de pruebas integrales de extremo a extremo (E2E) para los flujos de estudiante y psicólogo, corrección de bugs visuales y validación final de la plataforma publicada. | Pruebas integrales de funcionamiento y validación del despliegue en Azure y GitHub Pages. | Rol de colaboradora (C) en la matriz LACX y responsable de la tarea T4.7 de cierre. |
+
+#### Lecciones aprendidas y acuerdos de integración
+
+1. **Manejo de variables de entorno y CORS:** El reemplazo de los servicios *mock* por la API real en Azure requirió estandarizar la configuración en `.env.development` y en el cliente HTTP del frontend para evitar fallos de conexión entre `NextPath-WebPage` y la URL pública de Azure.
+2. **Migraciones resumibles en la canalización CI/CD:** Para evitar interrupciones durante el despliegue automático en Azure App Service, se estructuraron migraciones de Entity Framework Core resumibles e idempotentes en la canalización de GitHub Actions.
+3. **Validación interactiva con Scalar UI:** Implementar Scalar UI permitió probar los contratos OpenAPI, esquemas DTO y códigos de estado HTTP (`200`, `201`, `204`, `400`, `404`, etc.) antes de conectar los componentes de Vue.js.
+4. **Protección de ramas y flujo GitFlow:** Mantener la regla de no realizar *pushes* directos a `develop` o `main` y requerir revisiones cruzadas de *Pull Requests* previno conflictos de integración y garantizó un *build* estable en producción.
+
 ## 5.3. Validation Interviews
 
 ### 5.3.1. Diseño de Entrevistas
@@ -5988,23 +6544,105 @@ Datos del entrevistada:
 
 ### 5.3.3. Evaluaciones según heurísticas
 
+#### UX Heuristics & Principles Evaluation
+**Usability – Inclusive Design – Information Architecture**
+
+* **CARRERA:** Ingeniería de Software
+* **CURSO:** Aplicaciones Web
+* **PROFESORES:** Todos
+* **CLIENTE:** VocaFy
+* **SITE o APP A EVALUAR:** NextPath Web App & Landing Page
+
+#### TAREAS A EVALUAR
+El alcance de esta evaluación incluye la revisión de la usabilidad y experiencia de usuario a partir de las sesiones de validación (*Thinking Aloud* y entrevista semiestructurada) sobre las siguientes tareas y flujos clave de **NextPath**:
+
+* **T1: Navegación y realización del test vocacional / simulador de trayectorias**
+  Flujo de ingreso, exploración de la plataforma, realización de cuestionarios vocacionales dinámicos, consulta de resultados y simulación de trayectorias profesionales para estudiantes.
+* **T2: Exploración de carreras y gestión de favoritos / plan vocacional**
+  Búsqueda y revisión de opciones de carreras, guardado/consulta de carreras de interés y seguimiento de actividades del plan vocacional.
+* **T3: Monitoreo de estudiantes, reportes y programación de sesiones (rol psicólogo)**
+  Revisión de información de estudiantes, consulta de resultados vocacionales y reportes, programación de sesiones de orientación y guía del proceso de orientación vocacional.
+
+#### ESCALA DE SEVERIDAD
+Los errores y hallazgos serán puntuados tomando en cuenta la siguiente escala de severidad:
+
+| Nivel | Descripción |
+| :---: | :--- |
+| **1** | **Problema superficial:** puede ser fácilmente superado por el usuario o ocurre con muy poca frecuencia. No necesita ser arreglado a no ser que exista disponibilidad de tiempo. |
+| **2** | **Problema menor:** puede ocurrir un poco más frecuentemente o es un poco más difícil de superar para el usuario. Se le debería asignar una prioridad baja resolverlo de cara al siguiente *release*. |
+| **3** | **Problema mayor:** ocurre frecuentemente o los usuarios no son capaces de resolverlos. Es importante que sean corregidos y se les debe asignar una prioridad alta. |
+| **4** | **Problema muy grave:** un error de gran impacto que impide al usuario continuar con el uso de la herramienta. Es imperativo que sea corregido antes del lanzamiento. |
+
+#### TABLA RESUMEN
+
+| # | Problema / Hallazgo | Escala de severidad | Heurística / Principio violada(o) |
+| :---: | :--- | :---: | :--- |
+| **1** | Apartado de favoritos separado del flujo de exploración de carreras | 2 | Information Architecture (Agrupación lógica y cercanía); H7-Flexibilidad y eficiencia de uso |
+| **2** | Falta de indicaciones más claras y recomendaciones personalizadas para estudiantes | 2 | Inclusive Design (Claridad comunicativa y apoyo a distintos niveles); H1-Visibilidad del estado del sistema; H6-Reconocimiento antes que recuerdo |
+
+#### DESCRIPCIÓN DE PROBLEMAS
+
+**Problema 1: Apartado de favoritos separado del flujo de exploración de carreras**
+* **Severidad:** 2
+* **Descripción del problema:**
+  * Durante la validación con estudiantes (Joaquin Zavala, 17 años), se observó que aunque el flujo de actividades, la realización del test y la consulta de resultados son claros y satisfactorios, el apartado de *Favoritos* se percibe alejado del apartado de *Carreras*.
+  * Esto obliga al usuario a cambiar de sección o desplazarse más de lo necesario al revisar o gestionar las carreras que le interesan durante la exploración.
+* **Recomendación:**
+  * Acercar el acceso o enlace directo a *Favoritos* dentro de la vista de *Carreras* para agilizar la consulta de opciones guardadas sin interrumpir la exploración.
+* **Categorización:**
+  * **Problema en Information Architecture:** La relación entre explorar carreras y consultar las guardadas en favoritos requiere un salto adicional entre secciones en lugar de estar estrechamente vinculada en el flujo de exploración.
+  * **Problema en Heurística 7 (Flexibilidad y eficiencia de uso):** Falta un acceso directo más cercano que reduzca pasos a usuarios que revisan sus carreras favoritas mientras comparan opciones.
+
+**Problema 2: Falta de indicaciones más claras y recomendaciones personalizadas para estudiantes**
+* **Severidad:** 2
+* **Descripción del problema:**
+  * Desde la perspectiva de validación profesional (Silvia Herrera, 49 años, psicóloga), aunque el diseño, la organización, la navegación y las herramientas de seguimiento, resultados, reportes y programación de sesiones son intuitivas y útiles, se detectó que conviene reforzar las indicaciones y ofrecer recomendaciones más personalizadas para los estudiantes.
+  * Sin indicaciones más explícitas ni sugerencias adaptadas al perfil/avance del estudiante, el recorrido de orientación vocacional puede resultar menos guiado para quienes requieren mayor acompañamiento.
+* **Recomendación:**
+  * Incorporar indicaciones breves y claras en las etapas clave del proceso vocacional y mostrar recomendaciones personalizadas orientadas al estudiante como apoyo complementario al acompañamiento del psicólogo.
+* **Categorización:**
+  * **Problema en Inclusive Design:** Se puede fortalecer la claridad y el apoyo orientativo para estudiantes con distintos niveles de autonomía o necesidad de guía durante su proceso vocacional.
+  * **Problema en Heurística 1 (Visibilidad del estado del sistema) y Heurística 6 (Reconocimiento antes que recuerdo):** Orientaciones contextuales y recomendaciones visibles ayudan al usuario a identificar el siguiente paso y tomar decisiones sin depender solo de su propia iniciativa.
 ## 5.4. Video About-the-Product
+#### Enlaces de publicación
+
+| Plataforma | Enlace |
+|---|---|
+| Microsoft Stream | [Ver en Microsoft Stream](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202411261_upc_edu_pe/IQD8j10PzWQdTIktmJS-0eFoAQxsGrFrSoNI0IcHMf3qrsE?e=QkbQ8m) |
+| YouTube | [Ver en YouTube](https://youtu.be/cGNRzg1Cj1Q) |
 
 
 # Conclusiones
 
 ## Conclusiones
-- El análisis y desarrollo del proyecto demuestra que la desinformación y la utilización exclusiva de pruebas vocacionales genéricas son factores críticos que limitan que los jóvenes tomen decisiones informadas. Con nuestra  propuesta, solucionamos eficientemente este problema clave, proporcionando un entorno que reúne evaluaciones personalizadas y datos del mercado laboral, disminuyendo así la incertidumbre en los estudiantes.
--  Las validaciones confirmaron que los estudiantes no solo busca descubrir su perfil, sino que valora enormemente la simulación de trayectorias profesionales para proyectar su futuro. Por otro lado, los psicólogos educativos validaron nuestra premisa sobre su limitación de tiempo y recursos; destacando que perciben nuestra aplicación como una herramienta de apoyo complementaria y no como un reemplazo de su labor profesional.
-- Las validaciones tempranas respaldaron nuestras hipótesis principales, demostrando que la solución tiene una alta viabilidad para alcanzar las métricas establecidas en el proceso Lean UX. La retroalimentación obtenida proyecta que la herramienta logrará una alta valoración de utilidad por parte de los usuarios (apuntando al 80% de satisfacción esperada), facilitará la reducción del tiempo de evaluación para los psicólogos (acercándonos a la meta del 30% de optimización), y brindará a los estudiantes la confianza necesaria mediante simulaciones, encaminándonos a alcanzar el 70% de seguridad proyectada en su decisión vocacional.
 
+- **Consolidación de una solución integral:** Se completó el ciclo de desarrollo de **NextPath** integrando la aplicación web con los servicios RESTful en .NET Core (DDD / Clean Architecture) desplegados en Azure App Service, superando la etapa de prototipado y datos simulados.
+- **Cobertura de roles y flujos clave:** La plataforma atiende de manera articulada las necesidades de orientación, exploración, planificación y seguimiento tanto para estudiantes como para psicólogos.
+- **Documentación y trazabilidad del proyecto:** La exposición de la especificación OpenAPI mediante **Scalar UI**, junto con el trabajo colaborativo en GitHub y Trello, brinda claridad técnica y trazabilidad sobre los entregables de cada sprint.
+- **Mejora continua mediante validación:** La evaluación heurística y la retroalimentación de usuarios permitieron detectar fricciones de usabilidad y priorizar ajustes orientados a una experiencia más clara y eficiente.
 ## Recomendaciones
 
-- **Desarrollo del Core de la Web Application:** Tras la implementación de la Landing Page en este primer Sprint, el siguiente paso es desarrollar el flujo principal de las Web Applications. Esto incluye la programación del registro de usuarios, los paneles de control (dashboards) diferenciados para estudiantes y psicólogos, y la interfaz de los tests vocacionales.
-- **Integración de Web Services y Motores de IA:** Se recomienda priorizar la construcción de los Web Services que conectarán el frontend con la base de datos y los modelos de Inteligencia Artificial responsables de analizar las variables cognitivas y emocionales. Asimismo, se debe planificar la integración de APIs externas que provean información actualizada sobre el mercado laboral para alimentar las simulaciones de trayectorias.   
+- **Mantener sincronizada la documentación OpenAPI / Scalar UI:** Continuar actualizando las descripciones, ejemplos y esquemas DTO en el backend cada vez que se incorporen o modifiquen endpoints, de modo que la documentación en Scalar UI siga siendo una fuente confiable para el equipo y futuros desarrolladores
+- **Optimizar flujos y guía al usuario:** Acercar accesos contextuales entre vistas relacionadas (como la gestión de favoritos durante la exploración de carreras) e incorporar orientaciones claras que acompañen el recorrido del estudiante.
 - **Ejecución de Pruebas Piloto y Medición de Métricas**: Una vez desplegado el MVP completo, se recomienda ejecutar el periodo piloto de 2 meses con psicólogos y las 8 semanas de prueba beta con estudiantes. Esto permitirá recolectar datos cuantitativos reales para iterar la plataforma según las verdaderas necesidades de los segmentos objetivo antes de un lanzamiento comercial.
 
 ## Video About-the-Team
+
+| Inicio | Contenido |
+|---|---|
+| 00:00:00 | Testimonio de Fernando Sebastian Pérez Bellido |
+| 00:01:11 | Testimonio de Joaquin Cruzalegui Herrera |
+| 00:02:27 | Testimonio de Luciana Angelina Ravello Cárdenas |
+| 00:03:26 | Testimonio de Jesus Angel Yvan Miranda Cordova |
+| 00:04:48 | Testimonio de Alisee Muriel Torres Juárez |
+
+#### Enlaces de publicación
+
+| Plataforma | Enlace |
+|---|---|
+| Microsoft Stream | [Ver en Microsoft Stream](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202411261_upc_edu_pe/IQDrDQR39IDDS5lBOvIpYbafAU7DXA1g3g3YV1dgHU7Jf7E?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=P7YuFY) |
+| YouTube | [Ver en YouTube](https://youtu.be/OH6Tt2z6bUg) |
+
 
 # Bibliografía
 
@@ -6013,16 +6651,20 @@ Datos del entrevistada:
 
 **URL del repositorio (NextPath-LandingPage)** https://github.com/VocaFyTeam/NextPath-LandingPage.git
 
-**URL de landing page :** https://vocafyteam.github.io/NextPath-LandingPage/
-
-**URL de webapp:** https://vocafyteam.github.io/NextPath-WebPage/
-
-**Link del EventStorming (Miro):** https://miro.com/welcomeonboard/MEljTU1nWW9FSEhGU2RvcnRPQWJ0VFVxOGlzME9QR2M2a3kxdFRGVWUvUjMzU0RGN21qM3cyWjExV1krQSsvalVoblhxZlplK3BSUU0xV29mTGRtbUY3bEhWV2hMWDN1UjZ1bkVieUYyREtkcnR2eFBCb3dIcFFPRUdMZStsYlBBS2NFMDFkcUNFSnM0d3FEN050ekl3PT0hdjE=?share_link_id=62509929931.
+**Repositorio de la webApp en Github:** https://github.com/VocaFyTeam/NextPath-WebPage.git
 
 **Repositorio de la API simulada:** https://github.com/VocaFyTeam/NextPath-Mockups-Api.git
 
-**Repositorio de la webApp en Github:** https://github.com/VocaFyTeam/NextPath-WebPage.git
+**Repositorio del Backend (RESTful Web Services):** https://github.com/VocaFyTeam/NextPath-Platfomr-Api.git
 
-**TB1 Expo:**  
+## Enlaces de Despliegue y Documentación Interactiva
+* **URL de Landing Page:** https://vocafyteam.github.io/NextPath-LandingPage/
+* **URL de WebApp:** https://vocafyteam.github.io/NextPath-WebPage/
+* **URL de la API simulada desplegada:** https://nextpath-mockups-api.onrender.com/
+* **Documentación interactiva de la API (Scalar UI):** https://vocafy-nextpath-api-b6c8drehfra7apgk.brazilsouth-01.azurewebsites.net/scalar/v1
+* **Especificación OpenAPI (JSON):** https://vocafy-nextpath-api-b6c8drehfra7apgk.brazilsouth-01.azurewebsites.net/openapi/v1.json
 
-**URL de la API simulada desplegada:** https://nextpath-mockups-api.onrender.com/
+
+**Link del EventStorming (Miro):** https://miro.com/welcomeonboard/MEljTU1nWW9FSEhGU2RvcnRPQWJ0VFVxOGlzME9QR2M2a3kxdFRGVWUvUjMzU0RGN21qM3cyWjExV1krQSsvalVoblhxZlplK3BSUU0xV29mTGRtbUY3bEhWV2hMWDN1UjZ1bkVieUYyREtkcnR2eFBCb3dIcFFPRUdMZStsYlBBS2NFMDFkcUNFSnM0d3FEN050ekl3PT0hdjE=?share_link_id=62509929931.
+
+
