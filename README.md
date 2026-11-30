@@ -6596,6 +6596,12 @@ Los errores y hallazgos serán puntuados tomando en cuenta la siguiente escala d
   * **Problema en Inclusive Design:** Se puede fortalecer la claridad y el apoyo orientativo para estudiantes con distintos niveles de autonomía o necesidad de guía durante su proceso vocacional.
   * **Problema en Heurística 1 (Visibilidad del estado del sistema) y Heurística 6 (Reconocimiento antes que recuerdo):** Orientaciones contextuales y recomendaciones visibles ayudan al usuario a identificar el siguiente paso y tomar decisiones sin depender solo de su propia iniciativa.
 ## 5.4. Video About-the-Product
+#### Enlaces de publicación
+
+| Plataforma | Enlace |
+|---|---|
+| Microsoft Stream | [Ver en Microsoft Stream](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202411261_upc_edu_pe/IQD8j10PzWQdTIktmJS-0eFoAQxsGrFrSoNI0IcHMf3qrsE?e=QkbQ8m) |
+| YouTube | [Ver en YouTube](https://youtu.be/cGNRzg1Cj1Q) |
 
 
 # Conclusiones
