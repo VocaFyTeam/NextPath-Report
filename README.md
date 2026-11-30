@@ -6636,16 +6636,20 @@ Los errores y hallazgos serán puntuados tomando en cuenta la siguiente escala d
 
 **URL del repositorio (NextPath-LandingPage)** https://github.com/VocaFyTeam/NextPath-LandingPage.git
 
-**URL de landing page :** https://vocafyteam.github.io/NextPath-LandingPage/
-
-**URL de webapp:** https://vocafyteam.github.io/NextPath-WebPage/
-
-**Link del EventStorming (Miro):** https://miro.com/welcomeonboard/MEljTU1nWW9FSEhGU2RvcnRPQWJ0VFVxOGlzME9QR2M2a3kxdFRGVWUvUjMzU0RGN21qM3cyWjExV1krQSsvalVoblhxZlplK3BSUU0xV29mTGRtbUY3bEhWV2hMWDN1UjZ1bkVieUYyREtkcnR2eFBCb3dIcFFPRUdMZStsYlBBS2NFMDFkcUNFSnM0d3FEN050ekl3PT0hdjE=?share_link_id=62509929931.
+**Repositorio de la webApp en Github:** https://github.com/VocaFyTeam/NextPath-WebPage.git
 
 **Repositorio de la API simulada:** https://github.com/VocaFyTeam/NextPath-Mockups-Api.git
 
-**Repositorio de la webApp en Github:** https://github.com/VocaFyTeam/NextPath-WebPage.git
+**Repositorio del Backend (RESTful Web Services):** https://github.com/VocaFyTeam/NextPath-Platfomr-Api.git
 
-**TB1 Expo:**  
+## Enlaces de Despliegue y Documentación Interactiva
+* **URL de Landing Page:** https://vocafyteam.github.io/NextPath-WebPage/
+* **URL de WebApp:** https://vocafyteam.github.io/NextPath-WebPage/
+* **URL de la API simulada desplegada:** https://nextpath-mockups-api.onrender.com/
+* **Documentación interactiva de la API (Scalar UI):** https://vocafy-nextpath-api-b6c8drehfra7apgk.brazilsouth-01.azurewebsites.net/scalar/v1
+* **Especificación OpenAPI (JSON):** https://vocafy-nextpath-api-b6c8drehfra7apgk.brazilsouth-01.azurewebsites.net/openapi/v1.json
 
-**URL de la API simulada desplegada:** https://nextpath-mockups-api.onrender.com/
+
+**Link del EventStorming (Miro):** https://miro.com/welcomeonboard/MEljTU1nWW9FSEhGU2RvcnRPQWJ0VFVxOGlzME9QR2M2a3kxdFRGVWUvUjMzU0RGN21qM3cyWjExV1krQSsvalVoblhxZlplK3BSUU0xV29mTGRtbUY3bEhWV2hMWDN1UjZ1bkVieUYyREtkcnR2eFBCb3dIcFFPRUdMZStsYlBBS2NFMDFkcUNFSnM0d3FEN050ekl3PT0hdjE=?share_link_id=62509929931.
+
+
